@@ -84,7 +84,7 @@ const Navbar = () => {
           <Link to="/" className="imr-brand" onClick={closeMenu}>
 
             <img
-              src="/public/images/logo.png"
+              src="/images/logo.png"
               alt="IMR SQUARE Realty and Build"
               className="imr-logo"
             />
