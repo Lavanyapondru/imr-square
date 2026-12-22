@@ -1,0 +1,212 @@
+
+/* =====================================
+   SERVICES HERO SECTION
+===================================== */
+
+.imr-services-hero {
+  position: relative;
+  min-height: 520px;
+  display: flex;
+  align-items: center;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(13, 48, 29, 0.88) 0%,
+      rgba(22, 76, 45, 0.72) 55%,
+      rgba(22, 76, 45, 0.35) 100%
+    ),
+    url("/public/images/services-hero.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+/* OVERLAY */
+
+.imr-services-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(13, 48, 29, 0.25),
+    transparent 60%
+  );
+}
+
+/* CONTENT */
+
+.imr-services-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  padding: 70px 0;
+  animation: imrServicesFadeUp 1s ease forwards;
+}
+
+/* EYEBROW */
+
+.imr-services-hero-eyebrow {
+  display: inline-block;
+  color: #d4af57;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+/* HEADING */
+
+.imr-services-hero-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 54px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #fffdf6;
+  margin-bottom: 25px;
+}
+
+.imr-services-hero-content h1 span {
+  display: block;
+  color: #d4af57;
+}
+
+/* DIVIDER */
+
+.imr-services-hero-divider {
+  width: 75px;
+  height: 3px;
+  background: #c6a54a;
+  margin-bottom: 25px;
+}
+
+/* DESCRIPTION */
+
+.imr-services-hero-content p {
+  max-width: 650px;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  line-height: 1.9;
+  color: rgba(255, 253, 246, 0.88);
+  margin-bottom: 30px;
+}
+
+/* BREADCRUMB */
+
+.imr-services-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  color: #d4af57;
+}
+
+.imr-services-breadcrumb a {
+  color: #fffdf6;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.imr-services-breadcrumb a:hover {
+  color: #d4af57;
+}
+
+/* BOTTOM GOLD ACCENT */
+
+.imr-services-hero-bottom-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #164c2d,
+    #c6a54a,
+    #164c2d
+  );
+}
+
+/* ANIMATION */
+
+@keyframes imrServicesFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+  .imr-services-hero {
+    min-height: 460px;
+    background-position: center;
+  }
+
+  .imr-services-hero-content {
+    max-width: 680px;
+  }
+
+  .imr-services-hero-content h1 {
+    font-size: 44px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 576px) {
+  .imr-services-hero {
+    min-height: 420px;
+    background-position: 60% center;
+  }
+
+  .imr-services-hero-content {
+    padding: 55px 15px;
+  }
+
+  .imr-services-hero-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+  }
+
+  .imr-services-hero-content h1 {
+    font-size: 32px;
+    line-height: 1.35;
+    margin-bottom: 20px;
+  }
+
+  .imr-services-hero-divider {
+    margin-bottom: 20px;
+  }
+
+  .imr-services-hero-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .imr-services-breadcrumb {
+    font-size: 12px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .imr-services-hero-content {
+    animation: none;
+  }
+}

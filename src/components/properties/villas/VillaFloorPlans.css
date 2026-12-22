@@ -1,0 +1,525 @@
+
+/* ==================================
+   VILLA FLOOR PLANS
+================================== */
+
+.villa-floorplans-section {
+  padding: 90px 0;
+  background: #f8f5e9;
+}
+
+/* HEADING */
+
+.villa-floorplans-heading {
+  max-width: 760px;
+  text-align: center;
+  margin: 0 auto 40px;
+}
+
+.villa-floorplans-eyebrow {
+  display: inline-block;
+  color: #c6a54a;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.villa-floorplans-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  font-weight: 600;
+  color: #164c2d;
+  margin-bottom: 15px;
+}
+
+.villa-floorplans-heading h2 span {
+  color: #c6a54a;
+}
+
+.villa-floorplans-heading p {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #777367;
+  margin: 0;
+}
+
+/* FILTER TABS */
+
+.villa-floorplans-tabs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 35px;
+}
+
+.villa-floorplans-tabs button {
+  padding: 10px 25px;
+  background: transparent;
+  color: #164c2d;
+  border: 1px solid rgba(22, 76, 45, 0.2);
+  border-radius: 30px;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.villa-floorplans-tabs button:hover,
+.villa-floorplans-tabs button.active {
+  background: #164c2d;
+  color: #f4d77c;
+  border-color: #164c2d;
+}
+
+/* CARD */
+
+.villa-floorplan-card {
+  height: 100%;
+  background: #fffdf6;
+  border-radius: 12px;
+  border: 1px solid rgba(198, 165, 74, 0.2);
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(22, 76, 45, 0.05);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.villa-floorplan-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(22, 76, 45, 0.12);
+}
+
+/* IMAGE */
+
+.villa-floorplan-image {
+  height: 310px;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+}
+
+.villa-floorplan-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 20px;
+  transition: transform 0.5s ease;
+}
+
+.villa-floorplan-card:hover .villa-floorplan-image img {
+  transform: scale(1.04);
+}
+
+.villa-floorplan-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: #164c2d;
+  color: #f4d77c;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* IMAGE VIEW BUTTON */
+
+.villa-floorplan-zoom {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: #164c2d;
+  color: #fffdf6;
+  border: none;
+  border-radius: 5px;
+  font-size: 12px;
+  transition: background 0.3s ease;
+}
+
+.villa-floorplan-zoom:hover {
+  background: #c6a54a;
+  color: #164c2d;
+}
+
+/* CONTENT */
+
+.villa-floorplan-content {
+  padding: 25px;
+}
+
+.villa-floorplan-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #c6a54a;
+}
+
+.villa-floorplan-content h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 24px;
+  color: #164c2d;
+  margin: 8px 0 18px;
+}
+
+.villa-floorplan-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #777367;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(22, 76, 45, 0.1);
+}
+
+.villa-floorplan-area i {
+  color: #c6a54a;
+  font-size: 18px;
+}
+
+/* VIEW PLAN BUTTON */
+
+.villa-floorplan-view-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 20px;
+  padding: 13px 18px;
+  background: #164c2d;
+  color: #fffdf6;
+  border: none;
+  border-radius: 5px;
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  transition: background 0.3s ease;
+}
+
+.villa-floorplan-view-btn i {
+  color: #f4d77c;
+}
+
+.villa-floorplan-view-btn:hover {
+  background: #c6a54a;
+  color: #164c2d;
+}
+
+.villa-floorplan-view-btn:hover i {
+  color: #164c2d;
+}
+
+/* NOTE */
+
+.villa-floorplans-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 800px;
+  margin: 35px auto 0;
+  padding: 18px 22px;
+  background: rgba(198, 165, 74, 0.1);
+  border-left: 3px solid #c6a54a;
+}
+
+.villa-floorplans-note i {
+  color: #c6a54a;
+  font-size: 18px;
+}
+
+.villa-floorplans-note p {
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  line-height: 1.8;
+  color: #777367;
+  margin: 0;
+}
+
+/* MODAL */
+
+.villa-floorplan-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background: rgba(10, 25, 16, 0.88);
+}
+
+.villa-floorplan-modal-content {
+  width: 100%;
+  max-width: 1000px;
+  max-height: 90vh;
+  background: #fffdf6;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.villa-floorplan-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 25px;
+  background: #164c2d;
+  color: #fffdf6;
+}
+
+.villa-floorplan-modal-header span {
+  color: #f4d77c;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.villa-floorplan-modal-header h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  margin: 5px 0 0;
+}
+
+.villa-floorplan-modal-header button {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  color: #f4d77c;
+  transition: all 0.3s ease;
+}
+
+.villa-floorplan-modal-header button:hover {
+  background: #c6a54a;
+  color: #164c2d;
+}
+
+.villa-floorplan-modal-image {
+  height: 70vh;
+  padding: 20px;
+  overflow: auto;
+}
+
+.villa-floorplan-modal-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .villa-floorplans-section {
+    padding: 75px 0;
+  }
+
+  .villa-floorplans-heading h2 {
+    font-size: 36px;
+  }
+
+  .villa-floorplan-image {
+    height: 260px;
+  }
+
+  .villa-floorplan-content {
+    padding: 22px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+  .villa-floorplans-section {
+    padding: 60px 0;
+  }
+
+  .villa-floorplans-heading {
+    padding: 0 10px;
+  }
+
+  .villa-floorplans-heading h2 {
+    font-size: 30px;
+  }
+
+  .villa-floorplans-heading p {
+    font-size: 12px;
+  }
+
+  .villa-floorplans-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .villa-floorplans-tabs {
+    gap: 8px;
+    margin-bottom: 25px;
+  }
+
+  .villa-floorplans-tabs button {
+    padding: 8px 18px;
+    font-size: 12px;
+  }
+
+  .villa-floorplan-image {
+    height: 230px;
+  }
+
+  .villa-floorplan-content h3 {
+    font-size: 21px;
+  }
+
+  .villa-floorplans-note {
+    padding: 15px;
+  }
+
+  .villa-floorplans-note p {
+    font-size: 11px;
+  }
+
+  .villa-floorplan-modal {
+    padding: 12px;
+  }
+
+  .villa-floorplan-modal-header {
+    padding: 15px;
+  }
+
+  .villa-floorplan-modal-header h3 {
+    font-size: 19px;
+  }
+
+  .villa-floorplan-modal-image {
+    height: 65vh;
+    padding: 10px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .villa-floorplan-card,
+  .villa-floorplan-image img,
+  .villa-floorplan-zoom,
+  .villa-floorplan-view-btn {
+    transition: none;
+  }
+}
+
+/* FLOOR PLAN POPUP OVERLAY */
+
+.villa-floorplan-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 25px;
+
+  background: rgba(10, 25, 16, 0.85);
+}
+
+/* POPUP CONTAINER */
+
+.villa-floorplan-modal-content {
+  position: relative;
+
+  width: 100%;
+  max-width: 1250px;
+  max-height: 90vh;
+
+  background: #fffdf6;
+  border-radius: 12px;
+
+  overflow: auto;
+  padding: 15px;
+}
+
+/* FLOOR PLAN IMAGE */
+
+.villa-floorplan-popup-image {
+  display: block;
+
+  width: 100%;
+  max-height: 85vh;
+
+  object-fit: contain;
+
+  cursor: zoom-out;
+
+  border-radius: 8px;
+}
+
+/* CLOSE BUTTON */
+
+.villa-floorplan-close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+
+  z-index: 100000;
+
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #164c2d;
+  color: #f4d77c;
+
+  border: 2px solid #c6a54a;
+  border-radius: 50%;
+
+  font-size: 30px;
+  line-height: 1;
+
+  cursor: pointer;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+
+  transition: all 0.3s ease;
+}
+
+.villa-floorplan-close-btn:hover {
+  background: #c6a54a;
+  color: #164c2d;
+  transform: rotate(90deg);
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+  .villa-floorplan-modal {
+    padding: 10px;
+  }
+
+  .villa-floorplan-modal-content {
+    padding: 8px;
+    max-height: 95vh;
+  }
+
+  .villa-floorplan-popup-image {
+    max-height: 90vh;
+  }
+
+  .villa-floorplan-close-btn {
+    top: 12px;
+    right: 12px;
+    width: 38px;
+    height: 38px;
+    font-size: 25px;
+  }
+}

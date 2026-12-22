@@ -1,0 +1,306 @@
+
+/* ==================================
+   RESIDENTIAL PLOTS HERO
+================================== */
+
+.plots-hero-section {
+  position: relative;
+  min-height: 550px;
+  height: 75vh;
+  max-height: 750px;
+
+  display: flex;
+  align-items: center;
+
+  background-image: url("/images/residential-plots-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+}
+
+/* OVERLAY */
+
+.plots-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(15, 45, 27, 0.88) 0%,
+    rgba(22, 76, 45, 0.72) 45%,
+    rgba(22, 76, 45, 0.25) 100%
+  );
+}
+
+/* CONTAINER */
+
+.plots-hero-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 50px;
+}
+
+/* BREADCRUMB */
+
+.plots-hero-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  margin-bottom: 35px;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  color: #fffdf6;
+}
+
+.plots-hero-breadcrumb a {
+  color: #f4d77c;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.plots-hero-breadcrumb a:hover {
+  color: #ffffff;
+}
+
+.plots-hero-breadcrumb i {
+  font-size: 10px;
+  color: #c6a54a;
+}
+
+/* HERO CONTENT */
+
+.plots-hero-content {
+  max-width: 720px;
+  animation: plotsHeroFade 1s ease forwards;
+}
+
+.plots-hero-eyebrow {
+  display: inline-block;
+
+  color: #d4af57;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+
+  margin-bottom: 20px;
+}
+
+.plots-hero-content h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 58px;
+  font-weight: 600;
+  line-height: 1.2;
+
+  color: #fffdf6;
+
+  margin-bottom: 25px;
+}
+
+.plots-hero-content h1 span {
+  display: block;
+  color: #f4d77c;
+}
+
+.plots-hero-content p {
+  max-width: 600px;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  line-height: 1.9;
+
+  color: rgba(255, 253, 246, 0.85);
+
+  margin-bottom: 35px;
+}
+
+/* BUTTONS */
+
+.plots-hero-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.plots-hero-primary-btn,
+.plots-hero-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  padding: 15px 27px;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+
+  text-decoration: none;
+  border-radius: 4px;
+
+  transition: all 0.35s ease;
+}
+
+.plots-hero-primary-btn {
+  background: #c6a54a;
+  color: #164c2d;
+}
+
+.plots-hero-primary-btn:hover {
+  background: #f4d77c;
+  color: #164c2d;
+  transform: translateY(-3px);
+}
+
+.plots-hero-secondary-btn {
+  background: transparent;
+  color: #fffdf6;
+  border: 1px solid rgba(255, 253, 246, 0.6);
+}
+
+.plots-hero-secondary-btn:hover {
+  background: #fffdf6;
+  color: #164c2d;
+  transform: translateY(-3px);
+}
+
+/* BOTTOM TAGLINE */
+
+.plots-hero-bottom {
+  position: absolute;
+  bottom: 35px;
+  left: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.plots-hero-bottom span {
+  width: 45px;
+  height: 2px;
+  background: #c6a54a;
+}
+
+.plots-hero-bottom p {
+  color: #fffdf6;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+/* ANIMATION */
+
+@keyframes plotsHeroFade {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .plots-hero-section {
+    height: 65vh;
+    min-height: 500px;
+  }
+
+  .plots-hero-content h1 {
+    font-size: 46px;
+  }
+
+  .plots-hero-content p {
+    font-size: 14px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+  .plots-hero-section {
+    height: 600px;
+    min-height: 550px;
+    max-height: none;
+    background-position: 65% center;
+  }
+
+  .plots-hero-overlay {
+    background: linear-gradient(
+      90deg,
+      rgba(15, 45, 27, 0.9),
+      rgba(22, 76, 45, 0.6)
+    );
+  }
+
+  .plots-hero-container {
+    padding: 30px 20px 0;
+  }
+
+  .plots-hero-breadcrumb {
+    gap: 8px;
+    font-size: 10px;
+    margin-bottom: 30px;
+  }
+
+  .plots-hero-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .plots-hero-content h1 {
+    font-size: 36px;
+  }
+
+  .plots-hero-content p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .plots-hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .plots-hero-primary-btn,
+  .plots-hero-secondary-btn {
+    padding: 13px 20px;
+    font-size: 12px;
+  }
+
+  .plots-hero-bottom {
+    bottom: 25px;
+    left: 20px;
+  }
+
+  .plots-hero-bottom p {
+    font-size: 10px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .plots-hero-content {
+    animation: none;
+  }
+
+  .plots-hero-primary-btn,
+  .plots-hero-secondary-btn {
+    transition: none;
+  }
+}

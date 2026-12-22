@@ -1,0 +1,207 @@
+
+/* =================================
+   IMR SQUARE - CORE VALUES
+================================= */
+
+.imr-about-values {
+    padding: 70px 6%;
+    background: #F8F5E9;
+}
+
+.imr-about-values-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+
+.imr-about-values-header {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.imr-about-values-eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    color: #A88A37;
+}
+
+.imr-about-values-header h2 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 600;
+
+    color: #164C2D;
+}
+
+.imr-about-values-header h2 span {
+    color: #C6A54A;
+    font-style: italic;
+}
+
+.imr-about-values-header p {
+    margin: 15px 0 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+
+    color: #71695D;
+}
+
+/* VALUES GRID */
+
+.imr-about-values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* VALUE ITEM */
+
+.imr-about-value-item {
+    text-align: center;
+    padding: 25px 20px;
+
+    border-right: 1px solid rgba(198, 165, 74, 0.35);
+
+    transition: transform 0.3s ease;
+}
+
+.imr-about-value-item:last-child {
+    border-right: none;
+}
+
+.imr-about-value-item:hover {
+    transform: translateY(-5px);
+}
+
+/* ICON */
+
+.imr-about-value-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    background: #164C2D;
+    color: #D4AF57;
+
+    font-size: 24px;
+
+    box-shadow: 0 0 0 6px rgba(22, 76, 45, 0.07);
+
+    transition: all 0.3s ease;
+}
+
+.imr-about-value-item:hover .imr-about-value-icon {
+    background: #C6A54A;
+    color: #164C2D;
+}
+
+/* TITLE */
+
+.imr-about-value-item h3 {
+    margin: 0 0 12px;
+
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-weight: 600;
+
+    color: #164C2D;
+}
+
+/* DESCRIPTION */
+
+.imr-about-value-item p {
+    margin: 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+
+    color: #71695D;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+    .imr-about-values {
+        padding: 60px 5%;
+    }
+
+    .imr-about-values-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .imr-about-value-item {
+        border-right: none;
+        padding: 25px 20px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+    .imr-about-values {
+        padding: 50px 20px;
+    }
+
+    .imr-about-values-header {
+        margin-bottom: 30px;
+    }
+
+    .imr-about-values-header h2 {
+        font-size: 31px;
+    }
+
+    .imr-about-values-header p {
+        font-size: 12px;
+    }
+
+    .imr-about-values-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .imr-about-value-item {
+        padding: 22px 15px;
+        border-bottom: 1px solid rgba(198, 165, 74, 0.25);
+    }
+
+    .imr-about-value-item:last-child {
+        border-bottom: none;
+    }
+
+    .imr-about-value-icon {
+        width: 50px;
+        height: 50px;
+
+        margin-bottom: 16px;
+        font-size: 21px;
+    }
+
+    .imr-about-value-item h3 {
+        font-size: 19px;
+    }
+
+    .imr-about-value-item p {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,260 @@
+
+/* ===============================
+   CONTACT MAP SECTION
+================================ */
+
+.contact-map-section {
+    padding: 90px 0;
+    background: #F8F5E9;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Heading */
+
+.contact-map-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.contact-map-subtitle {
+    display: inline-block;
+    color: #C6A54A;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.contact-map-heading h2 {
+    font-family: "Playfair Display", serif;
+    color: #164C2D;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.contact-map-heading h2 span {
+    color: #C6A54A;
+}
+
+.contact-map-heading p {
+    color: #6B746B;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Map Wrapper */
+
+.contact-map-wrapper {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    min-height: 450px;
+    background: #FFFDF6;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(22, 76, 45, 0.10);
+    border: 1px solid rgba(198, 165, 74, 0.25);
+}
+
+/* Map */
+
+.contact-map-frame {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+}
+
+.contact-map-frame iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+}
+
+/* Location Details */
+
+.contact-map-details {
+    padding: 45px 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.contact-map-icon {
+    width: 58px;
+    height: 58px;
+    background: #164C2D;
+    color: #D4AF57;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.contact-map-label {
+    color: #C6A54A;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.contact-map-details h3 {
+    font-family: "Playfair Display", serif;
+    color: #164C2D;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.contact-map-address {
+    color: #6B746B;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Divider */
+
+.contact-map-divider {
+    width: 100%;
+    height: 1px;
+    background: rgba(198, 165, 74, 0.35);
+    margin-bottom: 20px;
+}
+
+/* Contact Details */
+
+.contact-map-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.contact-map-detail-item i {
+    color: #C6A54A;
+    font-size: 17px;
+}
+
+.contact-map-detail-item a {
+    color: #164C2D;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    overflow-wrap: anywhere;
+}
+
+.contact-map-detail-item a:hover {
+    color: #C6A54A;
+}
+
+.contact-map-note {
+    color: #7A8278;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 10px 0 25px;
+}
+
+/* Directions Button */
+
+.contact-map-directions-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #164C2D;
+    color: #FFFDF6;
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.contact-map-directions-btn i {
+    color: #D4AF57;
+}
+
+.contact-map-directions-btn:hover {
+    background: #C6A54A;
+    color: #164C2D;
+    transform: translateY(-3px);
+}
+
+.contact-map-directions-btn:hover i {
+    color: #164C2D;
+}
+
+/* ===============================
+   TABLET
+================================ */
+
+@media (max-width: 991px) {
+    .contact-map-section {
+        padding: 70px 0;
+    }
+
+    .contact-map-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-map-frame,
+    .contact-map-frame iframe {
+        min-height: 380px;
+    }
+
+    .contact-map-details {
+        padding: 40px;
+    }
+}
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width: 576px) {
+    .contact-map-section {
+        padding: 55px 0;
+    }
+
+    .contact-map-heading {
+        margin-bottom: 35px;
+    }
+
+    .contact-map-heading h2 {
+        font-size: 30px;
+    }
+
+    .contact-map-heading p {
+        font-size: 13px;
+    }
+
+    .contact-map-wrapper {
+        border-radius: 12px;
+    }
+
+    .contact-map-frame,
+    .contact-map-frame iframe {
+        min-height: 300px;
+    }
+
+    .contact-map-details {
+        padding: 30px 22px;
+    }
+
+    .contact-map-details h3 {
+        font-size: 22px;
+    }
+
+    .contact-map-directions-btn {
+        width: 100%;
+    }
+}

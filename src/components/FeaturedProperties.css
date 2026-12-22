@@ -1,0 +1,657 @@
+
+/* =========================================
+   FEATURED PROPERTIES
+========================================= */
+
+.imr-featured-section {
+  padding: 15px 0;
+
+  background: #fffdf6;
+
+  overflow: hidden;
+}
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.imr-featured-header {
+  text-align: center;
+
+  margin-bottom: 55px;
+
+  opacity: 0;
+  transform: translateY(35px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+
+.imr-featured-header.imr-featured-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.imr-featured-subtitle {
+  font-family: "Poppins", sans-serif;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  letter-spacing: 2.5px;
+
+  color: #164c2d;
+}
+
+/* TITLE ROW */
+
+.imr-featured-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 25px;
+
+  margin: 20px 0;
+}
+
+.imr-featured-title-row h2 {
+  font-family: "Playfair Display", serif;
+
+  font-size: 42px;
+  font-weight: 700;
+
+  color: #164c2d;
+
+  margin: 0;
+}
+
+.imr-featured-title-line {
+  width: 65px;
+  height: 2px;
+
+  background: #c6a54a;
+}
+
+/* DESCRIPTION */
+
+.imr-featured-header p {
+  font-family: "Poppins", sans-serif;
+
+  font-size: 14px;
+  line-height: 1.8;
+
+  color: #786e64;
+
+  max-width: 650px;
+
+  margin: 0 auto;
+}
+
+/* =========================================
+   PROPERTY CARD
+========================================= */
+
+.imr-property-card {
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #fffdf6;
+
+  border: 1px solid rgba(198, 165, 74, 0.25);
+
+  border-radius: 16px;
+
+  overflow: hidden;
+
+  box-shadow: 0 8px 25px rgba(22, 76, 45, 0.06);
+
+  opacity: 0;
+  transform: translateY(40px);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.imr-property-card.imr-featured-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.imr-property-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow: 0 20px 45px rgba(22, 76, 45, 0.14);
+
+  border-color: #c6a54a;
+}
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.imr-property-image-wrapper {
+  position: relative;
+
+  height: 260px;
+
+  overflow: hidden;
+}
+
+.imr-property-image {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transition: transform 0.7s ease;
+}
+
+.imr-property-card:hover .imr-property-image {
+  transform: scale(1.08);
+}
+
+/* IMAGE OVERLAY */
+
+.imr-property-image-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(22, 76, 45, 0.45),
+    transparent 60%
+  );
+
+  pointer-events: none;
+}
+
+/* STATUS */
+
+.imr-property-status {
+  position: absolute;
+
+  top: 18px;
+  left: 18px;
+
+  padding: 8px 14px;
+
+  background: #164c2d;
+
+  color: #fffdf6;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 10px;
+  font-weight: 500;
+
+  letter-spacing: 0.5px;
+
+  border-radius: 30px;
+
+  z-index: 2;
+}
+
+/* CATEGORY */
+
+.imr-property-category {
+  position: absolute;
+
+  bottom: 18px;
+  left: 18px;
+
+  color: #fffdf6;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  z-index: 2;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.imr-property-content {
+  display: flex;
+  flex-direction: column;
+
+  flex: 1;
+
+  padding: 25px 23px;
+}
+
+/* LOCATION */
+
+.imr-property-location {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  margin-bottom: 15px;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 11px;
+
+  color: #8a7c6e;
+}
+
+.imr-property-location i {
+  font-size: 15px;
+
+  color: #c6a54a;
+}
+
+/* TITLE */
+
+.imr-property-content h3 {
+  font-family: "Playfair Display", serif;
+
+  font-size: 23px;
+  font-weight: 700;
+
+  line-height: 1.4;
+
+  color: #164c2d;
+
+  margin-bottom: 15px;
+}
+
+/* DESCRIPTION */
+
+.imr-property-description {
+  font-family: "Poppins", sans-serif;
+
+  font-size: 12px;
+  line-height: 1.8;
+
+  color: #786e64;
+
+  margin-bottom: 25px;
+}
+
+/* =========================================
+   DETAILS
+========================================= */
+
+.imr-property-details {
+  display: flex;
+  flex-direction: column;
+
+  gap: 17px;
+
+  padding: 20px 0;
+
+  border-top: 1px solid #e9dfc9;
+  border-bottom: 1px solid #e9dfc9;
+}
+
+.imr-property-detail {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+}
+
+.imr-property-detail i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  background: #f1ead9;
+
+  border-radius: 10px;
+
+  font-size: 19px;
+
+  color: #164c2d;
+}
+
+.imr-property-detail div {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.imr-property-detail span {
+  font-family: "Poppins", sans-serif;
+
+  font-size: 10px;
+
+  color: #8a7c6e;
+}
+
+.imr-property-detail strong {
+  font-family: "Poppins", sans-serif;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  color: #164c2d;
+}
+
+/* =========================================
+   PRICE
+========================================= */
+
+.imr-property-price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 23px 0;
+}
+
+.imr-property-price-label {
+  font-family: "Poppins", sans-serif;
+
+  font-size: 10px;
+
+  color: #8a7c6e;
+}
+
+.imr-property-price-row h4 {
+  font-family: "Playfair Display", serif;
+
+  font-size: 19px;
+  font-weight: 700;
+
+  color: #164c2d;
+
+  margin: 8px 0 0;
+}
+
+.imr-property-price-icon {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #f1ead9;
+
+  border-radius: 50%;
+
+  color: #164c2d;
+
+  font-size: 17px;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.imr-property-actions {
+  display: flex;
+
+  gap: 10px;
+
+  margin-top: auto;
+}
+
+.imr-property-details-btn {
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  padding: 13px 12px;
+
+  background: #164c2d;
+
+  border: 1px solid #164c2d;
+
+  border-radius: 40px;
+
+  color: #fffdf6;
+
+  text-decoration: none;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 11px;
+  font-weight: 500;
+
+  transition: all 0.35s ease;
+}
+
+.imr-property-details-btn:hover {
+  background: #c6a54a;
+
+  border-color: #c6a54a;
+
+  color: #164c2d;
+}
+
+.imr-property-details-btn i {
+  transition: transform 0.3s ease;
+}
+
+.imr-property-details-btn:hover i {
+  transform: translateX(5px);
+}
+
+/* ENQUIRE BUTTON */
+
+.imr-property-enquire-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  padding: 13px 17px;
+
+  background: #f1ead9;
+
+  border: 1px solid #e5d6b2;
+
+  border-radius: 40px;
+
+  color: #164c2d;
+
+  text-decoration: none;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  transition: all 0.35s ease;
+}
+
+.imr-property-enquire-btn:hover {
+  background: #164c2d;
+
+  border-color: #164c2d;
+
+  color: #fffdf6;
+}
+
+/* =========================================
+   VIEW ALL BUTTON
+========================================= */
+
+.imr-featured-footer {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 55px;
+}
+
+.imr-featured-view-all {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 15px;
+
+  padding: 15px 30px;
+
+  background: transparent;
+
+  border: 1px solid #164c2d;
+
+  border-radius: 50px;
+
+  color: #164c2d;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  text-decoration: none;
+
+  transition: all 0.4s ease;
+}
+
+.imr-featured-view-all:hover {
+  background: #164c2d;
+
+  color: #fffdf6;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 10px 25px rgba(22, 76, 45, 0.15);
+}
+
+.imr-featured-view-all i {
+  transition: transform 0.3s ease;
+}
+
+.imr-featured-view-all:hover i {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+  .imr-featured-section {
+    padding: 15px 0;
+  }
+
+  .imr-featured-title-row h2 {
+    font-size: 35px;
+  }
+
+  .imr-property-image-wrapper {
+    height: 230px;
+  }
+
+  .imr-property-content {
+    padding: 22px 18px;
+  }
+
+  .imr-property-content h3 {
+    font-size: 21px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+  .imr-featured-section {
+    padding: 15px 0;
+  }
+
+  .imr-featured-header {
+    margin-bottom: 35px;
+  }
+
+  .imr-featured-subtitle {
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+  }
+
+  .imr-featured-title-row {
+    gap: 12px;
+  }
+
+  .imr-featured-title-row h2 {
+    font-size: 27px;
+  }
+
+  .imr-featured-title-line {
+    width: 30px;
+  }
+
+  .imr-featured-header p {
+    font-size: 12px;
+
+    padding: 0 10px;
+  }
+
+  .imr-property-image-wrapper {
+    height: 240px;
+  }
+
+  .imr-property-content {
+    padding: 22px 18px;
+  }
+
+  .imr-property-content h3 {
+    font-size: 22px;
+  }
+
+  .imr-property-description {
+    font-size: 12px;
+  }
+
+  .imr-featured-footer {
+    margin-top: 35px;
+  }
+
+  .imr-featured-view-all {
+    padding: 13px 23px;
+
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .imr-featured-header,
+  .imr-property-card,
+  .imr-property-image,
+  .imr-property-details-btn,
+  .imr-property-enquire-btn,
+  .imr-featured-view-all {
+    transition: none;
+  }
+
+  .imr-featured-header,
+  .imr-property-card {
+    opacity: 1;
+    transform: none;
+  }
+}

@@ -1,0 +1,348 @@
+
+/* =================================
+   IMR SQUARE ABOUT COMPANY SECTION
+================================= */
+
+.imr-about-company {
+    width: 100%;
+    padding: 100px 6%;
+    background: #FFFDF6;
+    overflow: hidden;
+}
+
+.imr-about-company-container {
+    max-width: 1320px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+/* LEFT IMAGE */
+
+.imr-about-company-image-wrapper {
+    position: relative;
+    padding: 0 0 30px 30px;
+}
+
+.imr-about-company-image {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    height: 520px;
+
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.imr-about-company-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.7s ease;
+}
+
+.imr-about-company-image:hover img {
+    transform: scale(1.05);
+}
+
+/* IMAGE DECORATION */
+
+.imr-about-company-image-decoration {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 75%;
+    height: 75%;
+
+    border: 3px solid #C6A54A;
+    border-radius: 8px;
+
+    z-index: 1;
+}
+
+/* COMPANY BADGE */
+
+.imr-about-company-experience {
+    position: absolute;
+    bottom: 55px;
+    right: -25px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 22px 28px;
+
+    background: #164C2D;
+    color: #FFFDF6;
+
+    border-left: 4px solid #C6A54A;
+    border-radius: 5px;
+
+    z-index: 3;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+.experience-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+    background: rgba(198, 165, 74, 0.15);
+
+    color: #D4AF57;
+    font-size: 24px;
+}
+
+.imr-about-company-experience h3 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    color: #FFFDF6;
+}
+
+.imr-about-company-experience p {
+    margin: 4px 0 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+
+    color: #D4AF57;
+}
+
+/* RIGHT CONTENT */
+
+.imr-about-company-content {
+    padding: 10px 0;
+}
+
+.imr-about-company-eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    color: #A88A37;
+}
+
+.imr-about-company-content h2 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 4vw, 50px);
+    font-weight: 600;
+    line-height: 1.25;
+
+    color: #164C2D;
+}
+
+.imr-about-company-content h2 span {
+    display: block;
+    margin-top: 5px;
+
+    color: #C6A54A;
+    font-style: italic;
+}
+
+.imr-about-company-divider {
+    width: 75px;
+    height: 4px;
+
+    margin: 25px 0;
+
+    border-radius: 5px;
+    background: #C6A54A;
+}
+
+.imr-about-company-description {
+    margin-bottom: 18px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+
+    color: #625B4E;
+}
+
+/* HIGHLIGHTS */
+
+.imr-about-company-highlights {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px 20px;
+
+    margin-top: 35px;
+}
+
+.imr-about-highlight {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.highlight-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 44px;
+    height: 44px;
+
+    border-radius: 50%;
+    background: rgba(22, 76, 45, 0.08);
+
+    color: #164C2D;
+    font-size: 20px;
+
+    transition: all 0.3s ease;
+}
+
+.imr-about-highlight:hover .highlight-icon {
+    background: #164C2D;
+    color: #D4AF57;
+    transform: translateY(-4px);
+}
+
+.imr-about-highlight h4 {
+    margin: 0 0 6px;
+
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 600;
+
+    color: #164C2D;
+}
+
+.imr-about-highlight p {
+    margin: 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    line-height: 1.7;
+
+    color: #81786A;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 991px) {
+    .imr-about-company {
+        padding: 75px 5%;
+    }
+
+    .imr-about-company-container {
+        grid-template-columns: 1fr;
+        gap: 55px;
+    }
+
+    .imr-about-company-image-wrapper {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    .imr-about-company-image {
+        height: 450px;
+    }
+
+    .imr-about-company-content {
+        max-width: 700px;
+        margin: 0 auto;
+    }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 576px) {
+    .imr-about-company {
+        padding: 55px 20px;
+    }
+
+    .imr-about-company-container {
+        gap: 40px;
+    }
+
+    .imr-about-company-image-wrapper {
+        padding: 0 0 20px 15px;
+    }
+
+    .imr-about-company-image {
+        height: 330px;
+    }
+
+    .imr-about-company-image-decoration {
+        width: 70%;
+        height: 65%;
+    }
+
+    .imr-about-company-experience {
+        bottom: 35px;
+        right: -5px;
+
+        gap: 10px;
+        padding: 14px 17px;
+    }
+
+    .experience-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 19px;
+    }
+
+    .imr-about-company-experience h3 {
+        font-size: 16px;
+    }
+
+    .imr-about-company-experience p {
+        font-size: 10px;
+    }
+
+    .imr-about-company-content h2 {
+        font-size: 34px;
+    }
+
+    .imr-about-company-eyebrow {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    .imr-about-company-description {
+        font-size: 13px;
+    }
+
+    .imr-about-company-highlights {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        margin-top: 28px;
+    }
+
+    .imr-about-highlight h4 {
+        font-size: 16px;
+    }
+
+    .imr-about-highlight p {
+        font-size: 12px;
+    }
+}

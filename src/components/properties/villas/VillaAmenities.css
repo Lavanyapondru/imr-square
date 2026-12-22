@@ -1,0 +1,256 @@
+
+/* ==================================
+   VILLA AMENITIES & LIFESTYLE
+================================== */
+
+.villa-amenities-section {
+  padding: 65px 0 75px;
+  background: #164c2d;
+  overflow: hidden;
+}
+
+/* HEADING */
+
+.villa-amenities-heading {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 35px;
+}
+
+.villa-amenities-heading > span {
+  color: #d4af57;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.villa-amenities-heading h2 {
+  color: #fffdf6;
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+  font-weight: 600;
+  margin: 12px 0;
+}
+
+.villa-amenities-heading h2 em {
+  color: #d4af57;
+  font-style: normal;
+}
+
+.villa-amenities-heading p {
+  color: rgba(255, 253, 246, 0.75);
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* SCROLLING WRAPPER */
+
+.villa-amenities-marquee {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.villa-amenity-track-wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* SCROLL TRACK */
+
+.villa-amenity-track {
+  display: flex;
+  width: max-content;
+  gap: 16px;
+  animation: villaAmenitiesLeft 32s linear infinite;
+  will-change: transform;
+}
+
+.villa-scroll-right .villa-amenity-track {
+  animation-name: villaAmenitiesRight;
+  animation-duration: 36s;
+}
+
+/* AMENITY CARD */
+
+.villa-amenity-card {
+  width: 210px;
+  min-height: 105px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #fffdf6;
+  border: 1px solid rgba(212, 175, 87, 0.3);
+  border-radius: 10px;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.villa-amenity-card:hover {
+  background: #f4d77c;
+  border-color: #f4d77c;
+  transform: translateY(-4px);
+}
+
+/* ICON */
+
+.villa-amenity-icon {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #164c2d;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+}
+
+.villa-amenity-icon i {
+  color: #f4d77c;
+  font-size: 22px;
+}
+
+.villa-amenity-card:hover .villa-amenity-icon {
+  background: #451f22;
+}
+
+/* TITLE */
+
+.villa-amenity-card h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #164c2d;
+  margin: 0;
+}
+
+/* AUTO SCROLL */
+
+@keyframes villaAmenitiesLeft {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes villaAmenitiesRight {
+  from {
+    transform: translateX(-50%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* PAUSE ON HOVER */
+
+.villa-amenities-marquee:hover .villa-amenity-track {
+  animation-play-state: paused;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .villa-amenities-section {
+    padding: 55px 0 65px;
+  }
+
+  .villa-amenities-heading h2 {
+    font-size: 32px;
+  }
+
+  .villa-amenity-card {
+    width: 190px;
+    min-height: 95px;
+    padding: 17px;
+  }
+
+  .villa-amenity-track {
+    gap: 13px;
+  }
+
+  .villa-amenities-marquee {
+    gap: 13px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+  .villa-amenities-section {
+    padding: 45px 0 55px;
+  }
+
+  .villa-amenities-heading {
+    padding: 0 18px;
+    margin-bottom: 25px;
+  }
+
+  .villa-amenities-heading > span {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .villa-amenities-heading h2 {
+    font-size: 27px;
+  }
+
+  .villa-amenities-heading p {
+    font-size: 12px;
+  }
+
+  .villa-amenity-card {
+    width: 165px;
+    min-height: 82px;
+    gap: 12px;
+    padding: 14px;
+  }
+
+  .villa-amenity-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+  }
+
+  .villa-amenity-icon i {
+    font-size: 19px;
+  }
+
+  .villa-amenity-card h3 {
+    font-size: 11px;
+  }
+
+  .villa-amenity-track {
+    gap: 10px;
+  }
+
+  .villa-amenities-marquee {
+    gap: 10px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .villa-amenity-track {
+    animation: none;
+  }
+
+  .villa-amenities-marquee {
+    overflow-x: auto;
+  }
+}

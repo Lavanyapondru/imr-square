@@ -1,0 +1,48 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap");
+
+:root {
+  --imr-green: #164c2d;
+  --imr-dark-green: #254333;
+  --imr-gold: #c6a54a;
+  --imr-ivory: #f8f5e9;
+  --imr-white: #ffffff;
+  --imr-text: #252525;
+  --imr-muted: #6b756d;
+
+  font-family: "Poppins", sans-serif;
+  color: var(--imr-text);
+  background: var(--imr-ivory);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: var(--imr-ivory);
+  color: var(--imr-text);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Playfair Display", serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}

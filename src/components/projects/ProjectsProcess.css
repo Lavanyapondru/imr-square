@@ -1,0 +1,266 @@
+
+/* =================================
+   PROJECT DEVELOPMENT PROCESS
+================================= */
+
+.imr-project-process {
+  background: #fffdf6;
+  padding: 100px 0;
+  overflow: hidden;
+}
+
+/* SECTION HEADER */
+
+.imr-process-header {
+  max-width: 750px;
+  margin: 0 auto 70px;
+}
+
+.imr-process-eyebrow {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #c6a54a;
+  margin-bottom: 15px;
+}
+
+.imr-process-header h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  font-weight: 600;
+  color: #164c2d;
+  line-height: 1.35;
+  margin-bottom: 20px;
+}
+
+.imr-process-header h2 span {
+  color: #c6a54a;
+}
+
+.imr-process-divider {
+  width: 70px;
+  height: 3px;
+  background: #c6a54a;
+  margin: 0 auto 22px;
+}
+
+.imr-process-header p {
+  font-family: "Poppins", sans-serif;
+  color: #72766f;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* PROCESS WRAPPER */
+
+.imr-process-wrapper {
+  position: relative;
+}
+
+/* CONNECTING LINE */
+
+.imr-process-line {
+  position: absolute;
+  top: 65px;
+  left: 12.5%;
+  width: 75%;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    #c6a54a,
+    #164c2d,
+    #c6a54a
+  );
+  opacity: 0.45;
+}
+
+/* PROCESS CARD */
+
+.imr-process-card {
+  position: relative;
+  height: 100%;
+  background: #f8f5e9;
+  border: 1px solid rgba(198, 165, 74, 0.2);
+  border-radius: 8px;
+  padding: 35px 25px;
+  text-align: center;
+  transition: all 0.35s ease;
+}
+
+.imr-process-card:hover {
+  transform: translateY(-8px);
+  background: #fffdf6;
+  border-color: #c6a54a;
+  box-shadow: 0 15px 35px rgba(22, 76, 45, 0.1);
+}
+
+/* STEP NUMBER */
+
+.imr-process-number {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: rgba(198, 165, 74, 0.25);
+}
+
+/* ICON */
+
+.imr-process-icon {
+  position: relative;
+  z-index: 2;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #164c2d;
+  border: 5px solid #fffdf6;
+  border-radius: 50%;
+  margin: 0 auto 28px;
+  color: #d4af57;
+  box-shadow: 0 0 0 1px rgba(198, 165, 74, 0.4);
+  transition: all 0.35s ease;
+}
+
+.imr-process-icon svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 1.7;
+}
+
+.imr-process-card:hover .imr-process-icon {
+  background: #c6a54a;
+  color: #164c2d;
+  transform: rotateY(180deg);
+}
+
+/* TITLE */
+
+.imr-process-card h4 {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #164c2d;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+/* DESCRIPTION */
+
+.imr-process-card p {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  color: #72766f;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+/* BOTTOM ARROW */
+
+.imr-process-arrow {
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(198, 165, 74, 0.15);
+  color: #164c2d;
+  border-radius: 50%;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+.imr-process-card:hover .imr-process-arrow {
+  background: #164c2d;
+  color: #d4af57;
+  transform: translateX(4px);
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 991px) {
+  .imr-project-process {
+    padding: 80px 0;
+  }
+
+  .imr-process-header h2 {
+    font-size: 36px;
+  }
+
+  .imr-process-line {
+    display: none;
+  }
+
+  .imr-process-card {
+    padding: 35px 22px;
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 576px) {
+  .imr-project-process {
+    padding: 60px 0;
+  }
+
+  .imr-process-header {
+    margin-bottom: 40px;
+  }
+
+  .imr-process-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .imr-process-header h2 {
+    font-size: 29px;
+  }
+
+  .imr-process-header p {
+    font-size: 13px;
+    padding: 0 10px;
+  }
+
+  .imr-process-card {
+    padding: 30px 22px;
+  }
+
+  .imr-process-icon {
+    width: 65px;
+    height: 65px;
+    margin-bottom: 22px;
+  }
+
+  .imr-process-card h4 {
+    font-size: 19px;
+  }
+
+  .imr-process-card p {
+    font-size: 12.5px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .imr-process-card,
+  .imr-process-icon,
+  .imr-process-arrow {
+    transition: none;
+  }
+
+  .imr-process-card:hover {
+    transform: none;
+  }
+}

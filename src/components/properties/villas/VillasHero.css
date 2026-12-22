@@ -1,0 +1,304 @@
+
+/* ================================
+   VILLAS HERO SECTION
+================================ */
+
+.villas-hero {
+    position: relative;
+    width: 100%;
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("/images/luxury-villas.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+    color: #FFFDF6;
+}
+
+/* Green Overlay */
+
+.villas-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(12, 48, 27, 0.92) 0%,
+        rgba(22, 76, 45, 0.78) 45%,
+        rgba(22, 76, 45, 0.35) 100%
+    );
+    z-index: 1;
+}
+
+/* Container */
+
+.villas-hero-container {
+    position: relative;
+    z-index: 2;
+    padding-top: 5px;
+    padding-bottom: 85px;
+}
+
+/* Content */
+
+.villas-hero-content {
+    max-width: 850px;
+    text-align: center;
+    margin: 0 auto;
+    animation: villasHeroFadeUp 1s ease forwards;
+}
+
+/* Eyebrow */
+
+.villas-hero-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #D4AF57;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.villas-hero-line {
+    display: inline-block;
+    width: 35px;
+    height: 1px;
+    background: #D4AF57;
+}
+
+/* Heading */
+
+.villas-hero-content h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 5.5vw, 76px);
+    font-weight: 100;
+    line-height: 1.2;
+    color: #FFFDF6;
+    margin-bottom: 25px;
+}
+
+.villas-hero-content h1 span {
+    color: #D4AF57;
+}
+
+/* Description */
+
+.villas-hero-content p {
+    max-width: 720px;
+    margin: 0 auto;
+    color: rgba(255, 253, 246, 0.92);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* Buttons */
+
+.villas-hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.villas-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Primary */
+
+.villas-btn-primary {
+    background: #C6A54A;
+    color: #164C2D;
+    border: 1px solid #C6A54A;
+}
+
+.villas-btn-primary:hover {
+    background: #FFFDF6;
+    border-color: #FFFDF6;
+    color: #164C2D;
+    transform: translateY(-3px);
+}
+
+/* Outline */
+
+.villas-btn-outline {
+    background: transparent;
+    color: #FFFDF6;
+    border: 1px solid rgba(255, 253, 246, 0.75);
+}
+
+.villas-btn-outline:hover {
+    background: #FFFDF6;
+    color: #164C2D;
+    transform: translateY(-3px);
+}
+
+.villas-hero-btn i {
+    font-size: 17px;
+}
+
+/* Breadcrumb */
+
+.villas-hero-breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+.villas-hero-breadcrumb a {
+    color: #FFFDF6;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.villas-hero-breadcrumb a:hover {
+    color: #D4AF57;
+}
+
+.villas-hero-breadcrumb i {
+    color: #D4AF57;
+    font-size: 12px;
+}
+
+.villas-hero-breadcrumb span {
+    color: #D4AF57;
+}
+
+/* Bottom Label */
+
+.villas-hero-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(12, 48, 27, 0.88);
+    border-top: 1px solid rgba(198, 165, 74, 0.3);
+    padding: 18px 15px;
+    z-index: 2;
+    text-align: center;
+}
+
+.villas-hero-bottom p {
+    margin: 0;
+    color: #D4AF57;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: 500;
+}
+
+/* Animation */
+
+@keyframes villasHeroFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 991px) {
+    .villas-hero {
+        min-height: 580px;
+    }
+
+    .villas-hero-content h1 {
+        font-size: 55px;
+    }
+
+    .villas-hero-container {
+        padding-top: 60px;
+        padding-bottom: 90px;
+    }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 576px) {
+    .villas-hero {
+        min-height: 560px;
+        background-position: 60% center;
+    }
+
+    .villas-hero-overlay {
+        background: rgba(12, 48, 27, 0.82);
+    }
+
+    .villas-hero-container {
+        padding: 60px 22px 90px;
+    }
+
+    .villas-hero-tag {
+        font-size: 10px;
+        letter-spacing: 2px;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .villas-hero-line {
+        width: 20px;
+    }
+
+    .villas-hero-content h1 {
+        font-size: 37px;
+        line-height: 1.3;
+    }
+
+    .villas-hero-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .villas-hero-buttons {
+        flex-direction: column;
+        gap: 14px;
+        margin-top: 28px;
+    }
+
+    .villas-hero-btn {
+        width: 100%;
+        padding: 14px 20px;
+    }
+
+    .villas-hero-breadcrumb {
+        gap: 10px;
+        font-size: 12px;
+        margin-top: 30px;
+    }
+
+    .villas-hero-bottom {
+        padding: 15px 10px;
+    }
+
+    .villas-hero-bottom p {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+}

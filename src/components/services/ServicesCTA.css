@@ -1,0 +1,258 @@
+
+/* =====================================
+   SERVICES CTA SECTION
+===================================== */
+
+.imr-services-cta {
+  position: relative;
+  padding: 100px 0;
+  background: linear-gradient(
+    120deg,
+    #103b23,
+    #164c2d,
+    #1d5835
+  );
+  overflow: hidden;
+}
+
+/* DECORATIVE BACKGROUND */
+
+.imr-services-cta-decoration {
+  position: absolute;
+  top: -180px;
+  right: -100px;
+  width: 500px;
+  height: 500px;
+  border: 1px solid rgba(198, 165, 74, 0.15);
+  border-radius: 50%;
+}
+
+.imr-services-cta-decoration::before {
+  content: "";
+  position: absolute;
+  inset: 45px;
+  border: 1px solid rgba(198, 165, 74, 0.12);
+  border-radius: 50%;
+}
+
+.imr-services-cta-decoration::after {
+  content: "";
+  position: absolute;
+  inset: 100px;
+  border: 1px solid rgba(198, 165, 74, 0.1);
+  border-radius: 50%;
+}
+
+/* CONTENT */
+
+.imr-services-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ICON */
+
+.imr-services-cta-icon {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(198, 165, 74, 0.12);
+  color: #d4af57;
+  border: 1px solid rgba(212, 175, 87, 0.45);
+  border-radius: 50%;
+  margin: 0 auto 25px;
+}
+
+.imr-services-cta-icon svg {
+  width: 34px;
+  height: 34px;
+  stroke-width: 1.5;
+}
+
+/* EYEBROW */
+
+.imr-services-cta-eyebrow {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  color: #d4af57;
+  margin-bottom: 20px;
+}
+
+/* HEADING */
+
+.imr-services-cta-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #fffdf6;
+  margin-bottom: 25px;
+}
+
+.imr-services-cta-content h2 span {
+  display: block;
+  color: #d4af57;
+}
+
+/* DESCRIPTION */
+
+.imr-services-cta-content p {
+  max-width: 680px;
+  margin: 0 auto 35px;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  line-height: 1.9;
+  color: rgba(255, 253, 246, 0.82);
+}
+
+/* BUTTONS */
+
+.imr-services-cta-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+/* PRIMARY BUTTON */
+
+.imr-services-cta-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 30px;
+  background: #c6a54a;
+  color: #164c2d;
+  border: 1px solid #c6a54a;
+  border-radius: 4px;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.imr-services-cta-primary:hover {
+  background: #fffdf6;
+  border-color: #fffdf6;
+  color: #164c2d;
+  transform: translateY(-3px);
+}
+
+.imr-services-cta-primary svg {
+  transition: transform 0.3s ease;
+}
+
+.imr-services-cta-primary:hover svg {
+  transform: translateX(5px);
+}
+
+/* SECONDARY BUTTON */
+
+.imr-services-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 28px;
+  border: 1px solid rgba(212, 175, 87, 0.7);
+  border-radius: 4px;
+  color: #fffdf6;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.imr-services-cta-secondary:hover {
+  background: rgba(212, 175, 87, 0.12);
+  border-color: #d4af57;
+  color: #d4af57;
+  transform: translateY(-3px);
+}
+
+/* BOTTOM ACCENT */
+
+.imr-services-cta-bottom-line {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: #c6a54a;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+  .imr-services-cta {
+    padding: 80px 0;
+  }
+
+  .imr-services-cta-content h2 {
+    font-size: 38px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 576px) {
+  .imr-services-cta {
+    padding: 65px 20px;
+  }
+
+  .imr-services-cta-icon {
+    width: 65px;
+    height: 65px;
+  }
+
+  .imr-services-cta-eyebrow {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .imr-services-cta-content h2 {
+    font-size: 29px;
+  }
+
+  .imr-services-cta-content p {
+    font-size: 12.5px;
+  }
+
+  .imr-services-cta-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .imr-services-cta-primary,
+  .imr-services-cta-secondary {
+    width: 100%;
+    max-width: 260px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .imr-services-cta-primary,
+  .imr-services-cta-primary svg,
+  .imr-services-cta-secondary {
+    transition: none;
+  }
+}

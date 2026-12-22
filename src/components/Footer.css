@@ -1,0 +1,552 @@
+
+/* =========================================
+   IMR SQUARE FOOTER
+========================================= */
+
+.imr-footer {
+  position: relative;
+
+  background: #164c2d;
+
+  color: #fffdf6;
+
+  font-family: "Poppins", sans-serif;
+
+  overflow: hidden;
+}
+
+/* TOP GOLD BORDER */
+
+.imr-footer::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 3px;
+
+  background: linear-gradient(
+    90deg,
+    #164c2d,
+    #c6a54a,
+    #164c2d
+  );
+}
+
+/* =========================================
+   MAIN FOOTER
+========================================= */
+
+.imr-footer-main {
+  padding-top: 80px;
+  padding-bottom: 65px;
+}
+
+/* =========================================
+   COMPANY BRAND
+========================================= */
+
+.imr-footer-brand {
+  margin-bottom: 25px;
+}
+
+.imr-footer-logo {
+  display: inline-flex;
+  align-items: center;
+
+  text-decoration: none;
+}
+
+.imr-footer-logo img {
+  width: 250px;
+  max-width: 100%;
+
+  height: auto;
+
+  object-fit: contain;
+
+  transition: transform 0.4s ease;
+}
+
+.imr-footer-logo:hover img {
+  transform: translateY(-3px);
+}
+
+/* DESCRIPTION */
+
+.imr-footer-description {
+  font-size: 13px;
+
+  line-height: 1.9;
+
+  color: #d9e3d8;
+
+  max-width: 350px;
+
+  margin-bottom: 25px;
+}
+
+/* =========================================
+   SOCIAL ICONS
+========================================= */
+
+.imr-footer-socials {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.imr-footer-social {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255, 253, 246, 0.08);
+
+  border: 1px solid rgba(198, 165, 74, 0.35);
+
+  border-radius: 50%;
+
+  color: #fffdf6;
+
+  font-size: 16px;
+
+  text-decoration: none;
+
+  transition: all 0.35s ease;
+}
+
+.imr-footer-social:hover {
+  background: #c6a54a;
+
+  border-color: #c6a54a;
+
+  color: #164c2d;
+
+  transform: translateY(-5px);
+}
+
+/* =========================================
+   FOOTER HEADINGS
+========================================= */
+
+.imr-footer-heading {
+  position: relative;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 22px;
+
+  font-weight: 700;
+
+  color: #fffdf6;
+
+  margin-bottom: 30px;
+
+  padding-bottom: 15px;
+}
+
+.imr-footer-heading::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 45px;
+  height: 2px;
+
+  background: #c6a54a;
+
+  transition: width 0.35s ease;
+}
+
+.imr-footer-heading:hover::after {
+  width: 75px;
+}
+
+/* =========================================
+   FOOTER LINKS
+========================================= */
+
+.imr-footer-links {
+  list-style: none;
+
+  padding: 0;
+  margin: 0;
+}
+
+.imr-footer-links li {
+  margin-bottom: 15px;
+}
+
+.imr-footer-links a {
+  position: relative;
+
+  display: inline-block;
+
+  font-size: 12px;
+
+  color: #d9e3d8;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.imr-footer-links a::before {
+  content: "";
+
+  display: inline-block;
+
+  width: 0;
+  height: 1px;
+
+  background: #c6a54a;
+
+  vertical-align: middle;
+
+  margin-right: 0;
+
+  transition: all 0.3s ease;
+}
+
+.imr-footer-links a:hover {
+  color: #c6a54a;
+
+  transform: translateX(5px);
+}
+
+.imr-footer-links a:hover::before {
+  width: 12px;
+
+  margin-right: 8px;
+}
+
+/* =========================================
+   CONTACT DETAILS
+========================================= */
+
+.imr-footer-contact {
+  display: flex;
+  flex-direction: column;
+
+  gap: 23px;
+}
+
+.imr-footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 15px;
+}
+
+/* CONTACT ICON */
+
+.imr-footer-contact-icon {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  background: rgba(255, 253, 246, 0.08);
+
+  border: 1px solid rgba(198, 165, 74, 0.4);
+
+  border-radius: 10px;
+
+  color: #c6a54a;
+
+  font-size: 17px;
+
+  transition: all 0.35s ease;
+}
+
+.imr-footer-contact-item:hover
+.imr-footer-contact-icon {
+  background: #c6a54a;
+
+  color: #164c2d;
+
+  transform: translateY(-3px);
+}
+
+/* CONTACT TEXT */
+
+.imr-footer-contact-item span {
+  display: block;
+
+  font-size: 11px;
+
+  color: #c6a54a;
+
+  margin-bottom: 7px;
+}
+
+.imr-footer-contact-item p,
+.imr-footer-contact-item a {
+  font-size: 12px;
+
+  line-height: 1.8;
+
+  color: #d9e3d8;
+
+  margin: 0;
+
+  text-decoration: none;
+
+  overflow-wrap: anywhere;
+
+  transition: color 0.3s ease;
+}
+
+.imr-footer-contact-item a:hover {
+  color: #c6a54a;
+}
+
+/* =========================================
+   WHATSAPP BUTTON
+========================================= */
+
+.imr-footer-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-top: 30px;
+
+  padding: 13px 22px;
+
+  background: #c6a54a;
+
+  border: 1px solid #c6a54a;
+
+  border-radius: 50px;
+
+  color: #164c2d;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  transition: all 0.35s ease;
+}
+
+.imr-footer-whatsapp:hover {
+  background: #fffdf6;
+
+  border-color: #fffdf6;
+
+  color: #164c2d;
+
+  transform: translateY(-4px);
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.imr-footer-whatsapp i {
+  font-size: 16px;
+}
+
+/* =========================================
+   FOOTER BOTTOM
+========================================= */
+
+.imr-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding: 25px 0;
+
+  border-top: 1px solid rgba(255, 253, 246, 0.15);
+}
+
+.imr-footer-bottom p {
+  font-size: 11px;
+
+  color: #cbd8cb;
+
+  margin: 0;
+}
+
+/* LEGAL LINKS */
+
+.imr-footer-legal {
+  display: flex;
+  align-items: center;
+
+  gap: 18px;
+}
+
+.imr-footer-legal a {
+  font-size: 11px;
+
+  color: #cbd8cb;
+
+  text-decoration: none;
+
+  transition: color 0.3s ease;
+}
+
+.imr-footer-legal a:hover {
+  color: #c6a54a;
+}
+
+.imr-footer-legal-divider {
+  width: 1px;
+  height: 14px;
+
+  background: #c6a54a;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .imr-footer-main {
+    padding-top: 65px;
+    padding-bottom: 45px;
+  }
+
+  .imr-footer-logo img {
+    width: 220px;
+  }
+
+  .imr-footer-heading {
+    font-size: 20px;
+  }
+
+  .imr-footer-description {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+  .imr-footer-main {
+    padding-top: 50px;
+    padding-bottom: 35px;
+  }
+
+  .imr-footer-logo img {
+    width: 210px;
+  }
+
+  .imr-footer-description {
+    max-width: 100%;
+
+    font-size: 12px;
+  }
+
+  .imr-footer-heading {
+    font-size: 19px;
+
+    margin-bottom: 25px;
+  }
+
+  .imr-footer-links li {
+    margin-bottom: 13px;
+  }
+
+  .imr-footer-links a {
+    font-size: 11px;
+  }
+
+  .imr-footer-contact {
+    gap: 20px;
+  }
+
+  .imr-footer-contact-item p,
+  .imr-footer-contact-item a {
+    font-size: 11px;
+  }
+
+  .imr-footer-bottom {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 18px;
+
+    padding: 25px 0;
+  }
+
+  .imr-footer-bottom p {
+    font-size: 10px;
+
+    line-height: 1.8;
+  }
+
+  .imr-footer-legal {
+    gap: 12px;
+  }
+
+  .imr-footer-legal a {
+    font-size: 10px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+  .imr-footer-heading {
+    font-size: 17px;
+  }
+
+  .imr-footer-links a {
+    font-size: 10px;
+  }
+
+  .imr-footer-contact-item {
+    gap: 10px;
+  }
+
+  .imr-footer-contact-icon {
+    width: 36px;
+    height: 36px;
+
+    font-size: 15px;
+  }
+
+  .imr-footer-legal {
+    flex-wrap: wrap;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .imr-footer *,
+  .imr-footer *::before,
+  .imr-footer *::after {
+    transition: none !important;
+    transform: none !important;
+  }
+}

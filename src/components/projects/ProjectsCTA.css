@@ -1,0 +1,220 @@
+
+/* ==============================
+   PROJECTS CTA SECTION
+================================ */
+
+.imr-projects-cta {
+  position: relative;
+  padding: 100px 0;
+  background:
+    linear-gradient(
+      110deg,
+      rgba(12, 53, 30, 0.97),
+      rgba(22, 76, 45, 0.91)
+    ),
+    url("/images/projects-cta-bg.jpg");
+
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+/* OVERLAY */
+
+.imr-projects-cta-overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40%;
+  height: 100%;
+  background: radial-gradient(
+    circle,
+    rgba(198, 165, 74, 0.12),
+    transparent 70%
+  );
+  pointer-events: none;
+}
+
+/* CONTENT */
+
+.imr-projects-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* LABEL */
+
+.imr-projects-cta-label {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  color: #d4af57;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+/* HEADING */
+
+.imr-projects-cta-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 44px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #fffdf6;
+  margin-bottom: 22px;
+}
+
+.imr-projects-cta-content h2 span {
+  color: #d4af57;
+}
+
+/* DESCRIPTION */
+
+.imr-projects-cta-content p {
+  max-width: 680px;
+  margin: 0 auto 35px;
+  color: rgba(255, 253, 246, 0.82);
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* BUTTONS */
+
+.imr-projects-cta-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* ENQUIRY BUTTON */
+
+.imr-projects-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 30px;
+  background: #c6a54a;
+  color: #164c2d;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.imr-projects-cta-btn:hover {
+  background: #fffdf6;
+  color: #164c2d;
+  transform: translateY(-3px);
+}
+
+.imr-projects-cta-btn svg {
+  transition: transform 0.3s ease;
+}
+
+.imr-projects-cta-btn:hover svg {
+  transform: translateX(5px);
+}
+
+/* PHONE BUTTON */
+
+.imr-projects-cta-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 25px;
+  color: #fffdf6;
+  border: 1px solid rgba(212, 175, 87, 0.7);
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.imr-projects-cta-phone:hover {
+  background: rgba(212, 175, 87, 0.12);
+  color: #d4af57;
+  border-color: #d4af57;
+}
+
+/* BOTTOM GOLD ACCENT */
+
+.imr-projects-cta-bottom-line {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: #c6a54a;
+}
+
+/* ==============================
+   TABLET RESPONSIVE
+================================ */
+
+@media (max-width: 991px) {
+  .imr-projects-cta {
+    padding: 80px 0;
+  }
+
+  .imr-projects-cta-content h2 {
+    font-size: 38px;
+  }
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+================================ */
+
+@media (max-width: 576px) {
+  .imr-projects-cta {
+    padding: 65px 20px;
+  }
+
+  .imr-projects-cta-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+
+  .imr-projects-cta-content h2 {
+    font-size: 29px;
+  }
+
+  .imr-projects-cta-content p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .imr-projects-cta-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .imr-projects-cta-btn,
+  .imr-projects-cta-phone {
+    width: 100%;
+    max-width: 260px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .imr-projects-cta-btn,
+  .imr-projects-cta-phone,
+  .imr-projects-cta-btn svg {
+    transition: none;
+  }
+}

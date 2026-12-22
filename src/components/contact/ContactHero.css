@@ -1,0 +1,224 @@
+
+/* ================================
+   IMR SQUARE CONTACT HERO
+================================ */
+
+.imr-contact-hero {
+    position: relative;
+    width: 100%;
+    min-height: 480px;
+
+    background-image: url("/images/services-hero.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    color: #FFFDF6;
+}
+
+/* OVERLAY */
+
+.imr-contact-hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(12, 44, 25, 0.88),
+        rgba(22, 76, 45, 0.72),
+        rgba(12, 44, 25, 0.35)
+    );
+
+    z-index: 1;
+}
+
+/* CONTENT */
+
+.imr-contact-hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 1200px;
+
+    padding: 80px 30px;
+    text-align: center;
+}
+
+.imr-contact-hero-subtitle {
+    display: inline-block;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 4px;
+
+    color: #D4AF57;
+    margin-bottom: 18px;
+}
+
+/* GOLD LINE */
+
+.imr-contact-gold-line {
+    width: 65px;
+    height: 3px;
+
+    background: #C6A54A;
+
+    margin: 0 auto 25px;
+}
+
+/* HEADING */
+
+.imr-contact-hero-content h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 58px;
+    font-weight: 600;
+
+    color: #FFFDF6;
+
+    margin-bottom: 22px;
+    line-height: 1.2;
+}
+
+.imr-contact-hero-content h1 span {
+    color: #D4AF57;
+}
+
+/* DESCRIPTION */
+
+.imr-contact-hero-content p {
+    max-width: 700px;
+
+    margin: 0 auto 30px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+
+    line-height: 1.9;
+    color: #F8F5E9;
+}
+
+/* BREADCRUMB */
+
+.imr-contact-breadcrumb {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+}
+
+.imr-contact-breadcrumb a {
+    color: #FFFDF6;
+    text-decoration: none;
+
+    transition: color 0.3s ease;
+}
+
+.imr-contact-breadcrumb a:hover {
+    color: #D4AF57;
+}
+
+.imr-contact-breadcrumb span {
+    color: #D4AF57;
+}
+
+.imr-contact-breadcrumb .imr-contact-current {
+    color: #D4AF57;
+}
+
+/* BOTTOM TEXT */
+
+.imr-contact-hero-bottom {
+    position: absolute;
+    z-index: 2;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 15px 20px;
+
+    text-align: center;
+
+    background: rgba(12, 44, 25, 0.65);
+
+    border-top: 1px solid rgba(198, 165, 74, 0.4);
+}
+
+.imr-contact-hero-bottom span {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    color: #D4AF57;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+    .imr-contact-hero {
+        min-height: 420px;
+    }
+
+    .imr-contact-hero-content h1 {
+        font-size: 48px;
+    }
+
+    .imr-contact-hero-content p {
+        font-size: 15px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 576px) {
+    .imr-contact-hero {
+        min-height: 380px;
+        background-position: center;
+    }
+
+    .imr-contact-hero-content {
+        padding: 60px 20px;
+    }
+
+    .imr-contact-hero-subtitle {
+        font-size: 10px;
+        letter-spacing: 2.5px;
+    }
+
+    .imr-contact-hero-content h1 {
+        font-size: 36px;
+        margin-bottom: 18px;
+    }
+
+    .imr-contact-hero-content p {
+        font-size: 13px;
+        line-height: 1.8;
+        margin-bottom: 25px;
+    }
+
+    .imr-contact-breadcrumb {
+        font-size: 12px;
+        gap: 10px;
+    }
+
+    .imr-contact-hero-bottom {
+        padding: 12px 10px;
+    }
+
+    .imr-contact-hero-bottom span {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+}

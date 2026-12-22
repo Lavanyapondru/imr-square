@@ -1,0 +1,578 @@
+
+/* ==========================================
+   IMR SQUARE - ABOUT SECTION
+========================================== */
+
+.imr-about-section {
+  width: 100%;
+  padding: 85px 0;
+  background: #f8f5e9;
+  overflow: hidden;
+}
+
+/* ==========================================
+   IMAGE WRAPPER
+========================================== */
+
+.imr-about-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  border-radius: 18px;
+  overflow: visible;
+  z-index: 1;
+}
+
+.imr-about-image {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 18px;
+  position: relative;
+  z-index: 2;
+
+  transition: transform 0.5s ease;
+}
+
+.imr-about-image-wrapper:hover .imr-about-image {
+  transform: scale(1.02);
+}
+
+/* IMAGE ACCENT */
+
+.imr-about-image-accent {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  right: -14px;
+  bottom: -14px;
+
+  border: 2px solid #c6a54a;
+  border-radius: 18px;
+
+  z-index: 0;
+}
+
+/* IMAGE OVERLAY */
+
+.imr-about-image-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+
+  background: rgba(248, 245, 233, 0.95);
+  padding: 20px 25px;
+
+  border-radius: 12px;
+
+  z-index: 3;
+
+  backdrop-filter: blur(8px);
+}
+
+/* IMAGE CAPTION */
+
+.imr-about-image-caption {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.imr-about-caption-icon {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #164c2d;
+  color: #f8f5e9;
+
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.imr-about-caption-icon i {
+  font-size: 30px;
+}
+
+.imr-about-image-caption h4 {
+  font-family: "Playfair Display", serif;
+  font-size: 23px;
+  font-weight: 700;
+
+  color: #164c2d;
+  margin: 0 0 4px;
+}
+
+.imr-about-image-caption p {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+
+  color: #625c4f;
+  margin: 0;
+}
+
+/* ==========================================
+   ABOUT CONTENT
+========================================== */
+
+.imr-about-content {
+  padding-left: 20px;
+}
+
+/* SECTION LABEL */
+
+.imr-section-label {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  margin-bottom: 18px;
+}
+
+.imr-section-label span {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+
+  letter-spacing: 3px;
+  color: #164c2d;
+}
+
+.imr-section-label-line {
+  width: 55px;
+  height: 2px;
+  background: #c6a54a;
+}
+
+/* HEADING */
+
+.imr-about-heading {
+  font-family: "Playfair Display", serif;
+  font-size: 44px;
+  font-weight: 700;
+
+  line-height: 1.2;
+  color: #164c2d;
+
+  margin-bottom: 22px;
+}
+
+.imr-about-heading span {
+  color: #164c2d;
+}
+
+/* DESCRIPTION */
+
+.imr-about-description {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+
+  line-height: 1.9;
+  color: #575b50;
+
+  margin-bottom: 15px;
+}
+
+/* ==========================================
+   FOUNDER
+========================================== */
+
+.imr-about-founder {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  padding: 20px 0;
+  margin: 20px 0;
+
+  border-top: 1px solid rgba(198, 165, 74, 0.35);
+  border-bottom: 1px solid rgba(198, 165, 74, 0.35);
+}
+
+.imr-founder-icon {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #e9eddf;
+  color: #164c2d;
+
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.imr-founder-icon i {
+  font-size: 30px;
+}
+
+.imr-founder-details span {
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+
+  letter-spacing: 2px;
+  color: #a18430;
+}
+
+.imr-founder-details h4 {
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 700;
+
+  color: #164c2d;
+  margin: 4px 0;
+}
+
+.imr-founder-details p {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+
+  color: #777267;
+  margin: 0;
+}
+
+/* ==========================================
+   COMPANY VALUES
+========================================== */
+
+.imr-about-values {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 0;
+  margin-bottom: 28px;
+}
+
+.imr-about-value {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  padding: 12px 18px;
+
+  border-right: 1px solid rgba(198, 165, 74, 0.45);
+}
+
+.imr-about-value:first-child {
+  padding-left: 0;
+}
+
+.imr-about-value:last-child {
+  border-right: none;
+}
+
+/* VALUE ICON */
+
+.imr-value-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  color: #164c2d;
+
+  margin-bottom: 10px;
+
+  transition: color 0.3s ease;
+}
+
+.imr-about-value:hover .imr-value-icon {
+  color: #c6a54a;
+}
+
+.imr-value-icon i {
+  font-size: 32px;
+}
+
+/* VALUE TEXT */
+
+.imr-value-text h5 {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+
+  color: #164c2d;
+
+  margin: 0 0 6px;
+}
+
+.imr-value-text p {
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+
+  line-height: 1.6;
+  color: #777267;
+
+  margin: 0;
+}
+
+/* ==========================================
+   KNOW MORE BUTTON
+========================================== */
+
+.imr-about-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+
+  padding: 14px 26px;
+
+  border: 1px solid #164c2d;
+  border-radius: 50px;
+
+  background: transparent;
+  color: #164c2d;
+
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+.imr-about-button span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: transform 0.3s ease;
+}
+
+.imr-about-button:hover {
+  background: #164c2d;
+  color: #fffdf6;
+  border-color: #164c2d;
+}
+
+.imr-about-button:hover span {
+  transform: translateX(5px);
+}
+
+/* ==========================================
+   LAPTOP RESPONSIVE
+========================================== */
+
+@media (max-width: 1200px) {
+  .imr-about-image-wrapper {
+    height: 430px;
+  }
+
+  .imr-about-content {
+    padding-left: 10px;
+  }
+
+  .imr-about-heading {
+    font-size: 38px;
+  }
+
+  .imr-about-value {
+    padding: 12px;
+  }
+
+  .imr-value-text h5 {
+    font-size: 13px;
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+  .imr-about-section {
+    padding: 65px 0;
+  }
+
+  .imr-about-image-wrapper {
+    height: 430px;
+    margin-bottom: 15px;
+  }
+
+  .imr-about-content {
+    padding-left: 0;
+    padding-top: 20px;
+  }
+
+  .imr-about-heading {
+    font-size: 40px;
+  }
+
+  .imr-about-description {
+    font-size: 14px;
+  }
+
+  .imr-about-values {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 576px) {
+  .imr-about-section {
+    padding: 45px 0;
+  }
+
+  .imr-about-image-wrapper {
+    height: 320px;
+    margin-bottom: 10px;
+  }
+
+  .imr-about-image {
+    border-radius: 14px;
+  }
+
+  .imr-about-image-accent {
+    right: -7px;
+    bottom: -7px;
+    border-radius: 14px;
+  }
+
+  .imr-about-image-overlay {
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+
+    padding: 14px;
+    border-radius: 10px;
+  }
+
+  .imr-about-caption-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .imr-about-caption-icon i {
+    font-size: 23px;
+  }
+
+  .imr-about-image-caption h4 {
+    font-size: 18px;
+  }
+
+  .imr-about-image-caption p {
+    font-size: 12px;
+  }
+
+  .imr-section-label span {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .imr-about-heading {
+    font-size: 32px;
+    margin-bottom: 18px;
+  }
+
+  .imr-about-description {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .imr-about-founder {
+    padding: 16px 0;
+    margin: 18px 0;
+  }
+
+  .imr-founder-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .imr-founder-icon i {
+    font-size: 25px;
+  }
+
+  .imr-founder-details h4 {
+    font-size: 19px;
+  }
+
+  .imr-founder-details p {
+    font-size: 11px;
+  }
+
+  .imr-about-values {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .imr-about-value {
+    flex-direction: row;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 12px 0;
+
+    border-right: none;
+    border-bottom: 1px solid rgba(198, 165, 74, 0.3);
+  }
+
+  .imr-about-value:first-child {
+    padding-left: 0;
+  }
+
+  .imr-about-value:last-child {
+    border-bottom: none;
+  }
+
+  .imr-value-icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  .imr-value-icon i {
+    font-size: 28px;
+  }
+
+  .imr-value-text h5 {
+    font-size: 13px;
+  }
+
+  .imr-value-text p {
+    font-size: 12px;
+  }
+
+  .imr-about-button {
+    padding: 12px 23px;
+    font-size: 13px;
+  }
+}
+
+/* ==========================================
+   EXTRA SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+  .imr-about-image-wrapper {
+    height: 270px;
+  }
+
+  .imr-about-heading {
+    font-size: 28px;
+  }
+
+  .imr-about-description {
+    font-size: 12px;
+  }
+}

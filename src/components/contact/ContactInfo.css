@@ -1,0 +1,266 @@
+
+/* ================================
+   IMR SQUARE CONTACT INFO
+================================ */
+
+.imr-contact-info-section {
+    width: 100%;
+    padding: 85px 0;
+    background: #F8F5E9;
+}
+
+.imr-contact-info-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* SECTION HEADING */
+
+.imr-contact-info-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.imr-contact-info-subtitle {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: #164C2D;
+}
+
+.imr-contact-info-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 44px;
+    font-weight: 600;
+    color: #164C2D;
+    margin: 15px 0;
+}
+
+.imr-contact-info-heading h2 span {
+    color: #C6A54A;
+}
+
+/* GOLD LINE */
+
+.imr-contact-info-line {
+    width: 65px;
+    height: 3px;
+    background: #C6A54A;
+    margin: 20px auto;
+}
+
+/* DESCRIPTION */
+
+.imr-contact-info-heading p {
+    max-width: 700px;
+    margin: auto;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+
+    color: #6B756B;
+}
+
+/* CARD GRID */
+
+.imr-contact-info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* CARD */
+
+.imr-contact-info-card {
+    position: relative;
+
+    padding: 35px 22px;
+    text-align: center;
+
+    background: #FFFDF6;
+
+    border: 1px solid rgba(198, 165, 74, 0.25);
+    border-radius: 5px;
+
+    box-shadow: 0 8px 25px rgba(22, 76, 45, 0.06);
+
+    transition: all 0.35s ease;
+}
+
+.imr-contact-info-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #C6A54A;
+
+    box-shadow: 0 15px 35px rgba(22, 76, 45, 0.12);
+}
+
+/* ICON */
+
+.imr-contact-info-icon {
+    width: 65px;
+    height: 65px;
+
+    margin: 0 auto 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #164C2D;
+    color: #D4AF57;
+
+    border-radius: 50%;
+
+    transition: all 0.35s ease;
+}
+
+.imr-contact-info-icon i {
+    font-size: 27px;
+}
+
+.imr-contact-info-card:hover .imr-contact-info-icon {
+    background: #C6A54A;
+    color: #164C2D;
+}
+
+/* TITLE */
+
+.imr-contact-info-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    font-weight: 600;
+
+    color: #164C2D;
+
+    margin-bottom: 10px;
+}
+
+/* SUBTEXT */
+
+.imr-contact-info-subtext {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+
+    color: #8A948A;
+
+    margin-bottom: 18px;
+}
+
+/* CONTACT VALUE */
+
+.imr-contact-info-value {
+    min-height: 42px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+
+    color: #452F26;
+
+    margin-bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow-wrap: anywhere;
+}
+
+/* LINK */
+
+.imr-contact-info-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    color: #164C2D;
+
+    text-decoration: none;
+
+    border-bottom: 1px solid #C6A54A;
+    padding-bottom: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.imr-contact-info-link i {
+    color: #C6A54A;
+    transition: transform 0.3s ease;
+}
+
+.imr-contact-info-link:hover {
+    color: #C6A54A;
+}
+
+.imr-contact-info-link:hover i {
+    transform: translateX(5px);
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 991px) {
+    .imr-contact-info-section {
+        padding: 70px 0;
+    }
+
+    .imr-contact-info-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .imr-contact-info-heading h2 {
+        font-size: 38px;
+    }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 576px) {
+    .imr-contact-info-section {
+        padding: 55px 0;
+    }
+
+    .imr-contact-info-container {
+        width: 92%;
+    }
+
+    .imr-contact-info-heading {
+        margin-bottom: 35px;
+    }
+
+    .imr-contact-info-heading h2 {
+        font-size: 30px;
+        line-height: 1.4;
+    }
+
+    .imr-contact-info-heading p {
+        font-size: 13px;
+    }
+
+    .imr-contact-info-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .imr-contact-info-card {
+        padding: 30px 20px;
+    }
+
+    .imr-contact-info-card h3 {
+        font-size: 21px;
+    }
+}

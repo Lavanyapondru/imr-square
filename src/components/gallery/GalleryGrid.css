@@ -1,0 +1,590 @@
+
+/* ================================
+   IMR SQUARE GALLERY IMAGE GRID
+================================ */
+
+.imr-gallery-grid-section {
+    background: #F8F5E9;
+    padding: 90px 0;
+    width: 100%;
+}
+
+.imr-gallery-grid-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* SECTION HEADING */
+
+.imr-gallery-grid-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.imr-gallery-grid-subtitle {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: #164C2D;
+}
+
+.imr-gallery-grid-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 44px;
+    font-weight: 600;
+    color: #164C2D;
+    margin: 15px 0;
+}
+
+.imr-gallery-grid-heading h2 span {
+    color: #C6A54A;
+}
+
+.imr-gallery-grid-line {
+    width: 65px;
+    height: 3px;
+    background: #C6A54A;
+    margin: 20px auto;
+}
+
+.imr-gallery-grid-heading p {
+    max-width: 650px;
+    margin: auto;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #6B756B;
+}
+
+/* CATEGORY FILTERS */
+
+.imr-gallery-filter-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 45px;
+}
+
+.imr-gallery-filter {
+    padding: 12px 24px;
+    border: 1px solid #164C2D;
+    background: transparent;
+    color: #164C2D;
+    border-radius: 30px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.imr-gallery-filter:hover {
+    background: #164C2D;
+    color: #FFFDF6;
+}
+
+.imr-gallery-filter.active {
+    background: #164C2D;
+    color: #FFFDF6;
+    border-color: #C6A54A;
+    box-shadow: 0 4px 12px rgba(22, 76, 45, 0.15);
+}
+
+/* IMAGE GRID */
+
+.imr-gallery-image-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* IMAGE CARD */
+
+.imr-gallery-image-card {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #FFFDF6;
+
+    box-shadow: 0 8px 25px rgba(22, 76, 45, 0.10);
+
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.imr-gallery-image-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 15px 35px rgba(22, 76, 45, 0.18);
+}
+
+/* IMAGE WRAPPER */
+
+.imr-gallery-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.imr-gallery-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.6s ease;
+}
+
+.imr-gallery-image-card:hover img {
+    transform: scale(1.08);
+}
+
+/* IMAGE OVERLAY */
+
+.imr-gallery-image-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    padding: 25px;
+
+    background: linear-gradient(
+        to top,
+        rgba(12, 44, 25, 0.90),
+        rgba(12, 44, 25, 0.20),
+        transparent
+    );
+
+    transition: background 0.3s ease;
+}
+
+.imr-gallery-image-overlay span {
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: #D4AF57;
+    margin-bottom: 8px;
+}
+
+.imr-gallery-image-overlay h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    font-weight: 500;
+
+    color: #FFFDF6;
+    margin: 0;
+
+    line-height: 1.4;
+}
+
+/* IMAGE COUNT */
+
+.imr-gallery-image-count {
+    text-align: center;
+    margin-top: 40px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    color: #6B756B;
+}
+
+.imr-gallery-image-count span {
+    color: #164C2D;
+    font-weight: 600;
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 991px) {
+    .imr-gallery-grid-section {
+        padding: 70px 0;
+    }
+
+    .imr-gallery-image-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .imr-gallery-image-wrapper {
+        height: 280px;
+    }
+
+    .imr-gallery-grid-heading h2 {
+        font-size: 38px;
+    }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 576px) {
+    .imr-gallery-grid-section {
+        padding: 55px 0;
+    }
+
+    .imr-gallery-grid-container {
+        width: 92%;
+    }
+
+    .imr-gallery-grid-heading {
+        margin-bottom: 30px;
+    }
+
+    .imr-gallery-grid-heading h2 {
+        font-size: 30px;
+    }
+
+    .imr-gallery-grid-heading p {
+        font-size: 13px;
+    }
+
+    .imr-gallery-filter-buttons {
+        gap: 10px;
+        margin-bottom: 30px;
+    }
+
+    .imr-gallery-filter {
+        padding: 9px 16px;
+        font-size: 11px;
+    }
+
+    .imr-gallery-image-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .imr-gallery-image-wrapper {
+        height: 260px;
+    }
+
+    .imr-gallery-image-overlay {
+        padding: 20px;
+    }
+
+    .imr-gallery-image-overlay h3 {
+        font-size: 20px;
+    }
+}
+
+/* ================================
+   GALLERY CLICK INTERACTION
+================================ */
+
+.imr-gallery-image-card {
+    cursor: pointer;
+}
+
+.imr-gallery-view-icon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #D4AF57;
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+
+    margin-top: 15px;
+
+    opacity: 0;
+    transform: translateY(10px);
+
+    transition: all 0.35s ease;
+}
+
+.imr-gallery-image-card:hover .imr-gallery-view-icon {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.imr-gallery-view-icon i {
+    font-size: 16px;
+}
+
+/* ================================
+   LIGHTBOX OVERLAY
+================================ */
+
+.imr-gallery-lightbox {
+    position: fixed;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(8, 20, 12, 0.94);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 20000;
+
+    padding: 30px;
+
+    animation: imrLightboxFade 0.3s ease;
+}
+
+/* LIGHTBOX CONTENT */
+
+.imr-gallery-lightbox-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 1000px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    animation: imrLightboxZoom 0.35s ease;
+}
+
+/* LARGE IMAGE */
+
+.imr-gallery-lightbox-image {
+    width: 100%;
+    height: 70vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imr-gallery-lightbox-image img {
+    max-width: 100%;
+    max-height: 100%;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 5px;
+
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* CLOSE BUTTON */
+
+.imr-gallery-lightbox-close {
+    position: absolute;
+
+    top: -45px;
+    right: 0;
+
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid rgba(212, 175, 87, 0.6);
+    border-radius: 50%;
+
+    background: #164C2D;
+    color: #D4AF57;
+
+    font-size: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.imr-gallery-lightbox-close:hover {
+    background: #C6A54A;
+    color: #164C2D;
+    transform: rotate(90deg);
+}
+
+/* PREVIOUS / NEXT BUTTONS */
+
+.imr-gallery-lightbox-prev,
+.imr-gallery-lightbox-next {
+    position: absolute;
+
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+    border: 1px solid rgba(212, 175, 87, 0.6);
+
+    background: #164C2D;
+    color: #D4AF57;
+
+    font-size: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.imr-gallery-lightbox-prev {
+    left: -70px;
+}
+
+.imr-gallery-lightbox-next {
+    right: -70px;
+}
+
+.imr-gallery-lightbox-prev:hover,
+.imr-gallery-lightbox-next:hover {
+    background: #C6A54A;
+    color: #164C2D;
+}
+
+/* IMAGE DETAILS */
+
+.imr-gallery-lightbox-details {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.imr-gallery-lightbox-details span {
+    color: #D4AF57;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.imr-gallery-lightbox-details h3 {
+    color: #FFFDF6;
+
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+
+    margin: 10px 0;
+}
+
+.imr-gallery-lightbox-details p {
+    color: #BFC8BF;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+
+    margin: 0;
+}
+
+/* ANIMATIONS */
+
+@keyframes imrLightboxFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes imrLightboxZoom {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 1100px) {
+    .imr-gallery-lightbox-prev {
+        left: 15px;
+    }
+
+    .imr-gallery-lightbox-next {
+        right: 15px;
+    }
+
+    .imr-gallery-lightbox-image {
+        height: 65vh;
+    }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 576px) {
+    .imr-gallery-lightbox {
+        padding: 15px;
+    }
+
+    .imr-gallery-lightbox-image {
+        height: 55vh;
+    }
+
+    .imr-gallery-lightbox-close {
+        top: -45px;
+        right: 0;
+
+        width: 36px;
+        height: 36px;
+    }
+
+    .imr-gallery-lightbox-prev,
+    .imr-gallery-lightbox-next {
+        width: 38px;
+        height: 38px;
+
+        font-size: 17px;
+
+        top: 45%;
+    }
+
+    .imr-gallery-lightbox-prev {
+        left: 5px;
+    }
+
+    .imr-gallery-lightbox-next {
+        right: 5px;
+    }
+
+    .imr-gallery-lightbox-details {
+        margin-top: 20px;
+    }
+
+    .imr-gallery-lightbox-details h3 {
+        font-size: 21px;
+    }
+
+    .imr-gallery-lightbox-details span {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+}

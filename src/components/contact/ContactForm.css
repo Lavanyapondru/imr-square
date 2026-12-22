@@ -1,0 +1,436 @@
+
+/* ================================
+   IMR SQUARE CONTACT ENQUIRY FORM
+================================ */
+
+.imr-contact-form-section {
+    width: 100%;
+    padding: 90px 0;
+    background: #FFFDF6;
+}
+
+.imr-contact-form-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 65px;
+
+    align-items: start;
+}
+
+/* ================================
+   LEFT INFORMATION
+================================ */
+
+.imr-contact-form-info {
+    padding-top: 25px;
+}
+
+.imr-contact-form-subtitle {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    color: #164C2D;
+}
+
+.imr-contact-form-info h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 42px;
+    font-weight: 600;
+
+    line-height: 1.4;
+
+    color: #164C2D;
+    margin: 20px 0;
+}
+
+.imr-contact-form-info h2 span {
+    color: #C6A54A;
+}
+
+/* GOLD LINE */
+
+.imr-contact-form-gold-line {
+    width: 65px;
+    height: 3px;
+    background: #C6A54A;
+    margin: 25px 0;
+}
+
+/* DESCRIPTION */
+
+.imr-contact-form-info > p {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+
+    color: #6B756B;
+    margin-bottom: 30px;
+}
+
+/* BENEFITS */
+
+.imr-contact-form-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.imr-contact-form-benefit {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+
+    color: #452F26;
+}
+
+.imr-contact-form-benefit i {
+    font-size: 18px;
+    color: #C6A54A;
+}
+
+/* DIRECT CONTACT */
+
+.imr-contact-form-direct {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    margin-top: 40px;
+    padding: 25px;
+
+    background: #164C2D;
+    border-left: 4px solid #C6A54A;
+}
+
+.imr-contact-form-direct > i {
+    font-size: 28px;
+    color: #D4AF57;
+}
+
+.imr-contact-form-direct div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.imr-contact-form-direct span {
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    color: #E5E9E0;
+}
+
+.imr-contact-form-direct a {
+    font-family: "Poppins", sans-serif;
+    font-size: 17px;
+    font-weight: 600;
+
+    color: #D4AF57;
+    text-decoration: none;
+}
+
+/* ================================
+   FORM CARD
+================================ */
+
+.imr-contact-form-card {
+    background: #F8F5E9;
+
+    padding: 40px;
+
+    border: 1px solid rgba(198, 165, 74, 0.25);
+    border-radius: 5px;
+
+    box-shadow: 0 10px 35px rgba(22, 76, 45, 0.08);
+}
+
+.imr-contact-form-card-heading {
+    margin-bottom: 30px;
+}
+
+.imr-contact-form-card-heading h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 600;
+
+    color: #164C2D;
+    margin-bottom: 12px;
+}
+
+.imr-contact-form-card-heading p {
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    line-height: 1.7;
+
+    color: #6B756B;
+}
+
+/* FORM GROUP */
+
+.imr-contact-form-group {
+    display: flex;
+    flex-direction: column;
+
+    margin-bottom: 22px;
+}
+
+.imr-contact-form-group label {
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+
+    color: #164C2D;
+    margin-bottom: 10px;
+}
+
+.imr-contact-form-group label span {
+    color: #C6A54A;
+}
+
+/* INPUTS */
+
+.imr-contact-form-group input,
+.imr-contact-form-group select,
+.imr-contact-form-group textarea {
+    width: 100%;
+
+    padding: 14px 16px;
+
+    background: #FFFDF6;
+
+    border: 1px solid #DDD8C8;
+    border-radius: 3px;
+
+    outline: none;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+
+    color: #452F26;
+
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.imr-contact-form-group input::placeholder,
+.imr-contact-form-group textarea::placeholder {
+    color: #A49D8F;
+}
+
+.imr-contact-form-group input:focus,
+.imr-contact-form-group select:focus,
+.imr-contact-form-group textarea:focus {
+    border-color: #164C2D;
+
+    box-shadow: 0 0 0 3px rgba(22, 76, 45, 0.08);
+}
+
+.imr-contact-form-group textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+/* ERROR */
+
+.imr-contact-form-group input[aria-invalid="true"],
+.imr-contact-form-group select[aria-invalid="true"],
+.imr-contact-form-group textarea[aria-invalid="true"] {
+    border-color: #B83232;
+}
+
+.imr-contact-form-error {
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+
+    color: #B83232;
+    margin-top: 7px;
+}
+
+/* SUCCESS */
+
+.imr-contact-form-success {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    padding: 15px;
+
+    margin-bottom: 25px;
+
+    background: #E8F3E9;
+    border: 1px solid #A5C9A8;
+    border-radius: 4px;
+
+    color: #164C2D;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.imr-contact-form-success i {
+    font-size: 18px;
+}
+
+/* SUBMIT BUTTON */
+
+.imr-contact-form-submit {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 16px 25px;
+
+    background: #164C2D;
+    color: #FFFDF6;
+
+    border: 1px solid #164C2D;
+    border-radius: 3px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.imr-contact-form-submit i {
+    color: #D4AF57;
+    transition: transform 0.3s ease;
+}
+
+.imr-contact-form-submit:hover {
+    background: #C6A54A;
+    color: #164C2D;
+    border-color: #C6A54A;
+}
+
+.imr-contact-form-submit:hover i {
+    color: #164C2D;
+    transform: translateX(5px);
+}
+
+/* FORM NOTE */
+
+.imr-contact-form-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 20px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 10px;
+
+    color: #8A948A;
+}
+
+.imr-contact-form-note i {
+    font-size: 15px;
+    color: #164C2D;
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 991px) {
+    .imr-contact-form-section {
+        padding: 70px 0;
+    }
+
+    .imr-contact-form-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+
+        max-width: 750px;
+    }
+
+    .imr-contact-form-info {
+        padding-top: 0;
+    }
+
+    .imr-contact-form-info h2 {
+        font-size: 38px;
+    }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 576px) {
+    .imr-contact-form-section {
+        padding: 55px 0;
+    }
+
+    .imr-contact-form-container {
+        width: 92%;
+        gap: 35px;
+    }
+
+    .imr-contact-form-info h2 {
+        font-size: 30px;
+    }
+
+    .imr-contact-form-info > p {
+        font-size: 13px;
+    }
+
+    .imr-contact-form-benefit {
+        font-size: 12px;
+    }
+
+    .imr-contact-form-direct {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .imr-contact-form-direct a {
+        font-size: 15px;
+    }
+
+    .imr-contact-form-card {
+        padding: 25px 20px;
+    }
+
+    .imr-contact-form-card-heading h3 {
+        font-size: 26px;
+    }
+
+    .imr-contact-form-card-heading p {
+        font-size: 12px;
+    }
+
+    .imr-contact-form-group input,
+    .imr-contact-form-group select,
+    .imr-contact-form-group textarea {
+        padding: 13px;
+        font-size: 12px;
+    }
+
+    .imr-contact-form-submit {
+        padding: 14px;
+        font-size: 13px;
+    }
+
+    .imr-contact-form-note {
+        font-size: 9px;
+        text-align: center;
+    }
+}

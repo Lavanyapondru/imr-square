@@ -1,0 +1,261 @@
+
+/* =====================================
+   SERVICES WHY CHOOSE SECTION
+===================================== */
+
+.imr-services-why {
+  background: #fffdf6;
+  padding: 100px 0;
+  overflow: hidden;
+}
+
+/* IMAGE */
+
+.imr-services-why-image {
+  position: relative;
+  min-height: 520px;
+}
+
+.imr-services-why-image img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  border-radius: 6px;
+  position: relative;
+  z-index: 2;
+}
+
+/* GOLD IMAGE ACCENT */
+
+.imr-services-why-image-accent {
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  width: 75%;
+  height: 75%;
+  border: 2px solid #c6a54a;
+  border-radius: 6px;
+  z-index: 1;
+}
+
+/* IMAGE LABEL */
+
+.imr-services-why-image-label {
+  position: absolute;
+  bottom: 25px;
+  left: 25px;
+  z-index: 3;
+  background: rgba(22, 76, 45, 0.94);
+  padding: 22px 28px;
+  border-left: 3px solid #c6a54a;
+}
+
+.imr-services-why-image-label span {
+  color: #d4af57;
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.imr-services-why-image-label p {
+  color: #fffdf6;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  margin: 8px 0 0;
+}
+
+/* CONTENT */
+
+.imr-services-why-content {
+  padding-left: 20px;
+}
+
+/* EYEBROW */
+
+.imr-services-why-eyebrow {
+  display: inline-block;
+  color: #c6a54a;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+/* HEADING */
+
+.imr-services-why-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 40px;
+  font-weight: 600;
+  color: #164c2d;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.imr-services-why-content h2 span {
+  display: block;
+  color: #c6a54a;
+}
+
+/* DIVIDER */
+
+.imr-services-why-divider {
+  width: 70px;
+  height: 3px;
+  background: #c6a54a;
+  margin-bottom: 25px;
+}
+
+/* INTRO */
+
+.imr-services-why-intro {
+  font-family: "Poppins", sans-serif;
+  color: #72766f;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+/* REASON ITEM */
+
+.imr-services-why-item {
+  padding: 5px 0 10px;
+  transition: transform 0.3s ease;
+}
+
+.imr-services-why-item:hover {
+  transform: translateY(-5px);
+}
+
+/* ICON */
+
+.imr-services-why-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(22, 76, 45, 0.08);
+  color: #164c2d;
+  border: 1px solid rgba(198, 165, 74, 0.3);
+  border-radius: 50%;
+  margin-bottom: 18px;
+  transition: all 0.3s ease;
+}
+
+.imr-services-why-icon svg {
+  width: 25px;
+  height: 25px;
+  stroke-width: 1.7;
+}
+
+.imr-services-why-item:hover .imr-services-why-icon {
+  background: #164c2d;
+  color: #d4af57;
+}
+
+/* TITLE */
+
+.imr-services-why-item h4 {
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  font-weight: 600;
+  color: #164c2d;
+  margin-bottom: 12px;
+}
+
+/* DESCRIPTION */
+
+.imr-services-why-item p {
+  font-family: "Poppins", sans-serif;
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: #72766f;
+  margin-bottom: 0;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 991px) {
+  .imr-services-why {
+    padding: 80px 0;
+  }
+
+  .imr-services-why-image {
+    min-height: 400px;
+  }
+
+  .imr-services-why-image img {
+    height: 400px;
+  }
+
+  .imr-services-why-content {
+    padding-left: 0;
+  }
+
+  .imr-services-why-content h2 {
+    font-size: 35px;
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 576px) {
+  .imr-services-why {
+    padding: 60px 0;
+  }
+
+  .imr-services-why-image {
+    min-height: 320px;
+  }
+
+  .imr-services-why-image img {
+    height: 320px;
+  }
+
+  .imr-services-why-image-accent {
+    bottom: -10px;
+    left: -10px;
+  }
+
+  .imr-services-why-image-label {
+    bottom: 15px;
+    left: 15px;
+    padding: 15px 20px;
+  }
+
+  .imr-services-why-image-label span {
+    font-size: 18px;
+  }
+
+  .imr-services-why-content h2 {
+    font-size: 29px;
+  }
+
+  .imr-services-why-intro {
+    font-size: 13px;
+  }
+
+  .imr-services-why-item h4 {
+    font-size: 18px;
+  }
+
+  .imr-services-why-item p {
+    font-size: 12px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .imr-services-why-item,
+  .imr-services-why-icon {
+    transition: none;
+  }
+}

@@ -1,0 +1,248 @@
+
+/* =================================
+   IMR SQUARE - WHY CHOOSE US
+================================= */
+
+.imr-about-why {
+    padding: 75px 6%;
+    background: #FFFDF6;
+}
+
+.imr-about-why-container {
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+/* =================================
+   SECTION HEADER
+================================= */
+
+.imr-about-why-header {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.imr-about-why-eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    color: #A88A37;
+}
+
+.imr-about-why-header h2 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 600;
+
+    color: #164C2D;
+}
+
+.imr-about-why-header h2 span {
+    color: #C6A54A;
+    font-style: italic;
+}
+
+.imr-about-why-header p {
+    margin-top: 15px;
+    margin-bottom: 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+
+    color: #71695D;
+}
+
+/* =================================
+   FEATURE GRID
+================================= */
+
+.imr-about-why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* =================================
+   FEATURE CARD
+================================= */
+
+.imr-about-why-card {
+    position: relative;
+
+    padding: 30px 23px;
+
+    background: #F8F5E9;
+
+    border: 1px solid rgba(198, 165, 74, 0.2);
+    border-radius: 8px;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        background 0.35s ease;
+
+    overflow: hidden;
+}
+
+.imr-about-why-card:hover {
+    transform: translateY(-6px);
+
+    background: #FFFDF6;
+
+    box-shadow: 0 15px 35px rgba(22, 76, 45, 0.08);
+}
+
+/* =================================
+   ICON
+================================= */
+
+.imr-about-why-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+
+    margin-bottom: 22px;
+
+    background: #164C2D;
+    border-radius: 50%;
+
+    color: #D4AF57;
+    font-size: 23px;
+
+    transition: all 0.35s ease;
+}
+
+.imr-about-why-card:hover .imr-about-why-icon {
+    background: #C6A54A;
+    color: #164C2D;
+
+    transform: scale(1.06);
+}
+
+/* =================================
+   TITLE
+================================= */
+
+.imr-about-why-card h3 {
+    margin: 0 0 12px;
+
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    color: #164C2D;
+}
+
+/* =================================
+   DESCRIPTION
+================================= */
+
+.imr-about-why-card p {
+    margin: 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+
+    color: #71695D;
+}
+
+/* =================================
+   GOLD ACCENT
+================================= */
+
+.imr-about-why-line {
+    width: 35px;
+    height: 3px;
+
+    margin-top: 20px;
+
+    background: #C6A54A;
+    border-radius: 5px;
+
+    transition: width 0.35s ease;
+}
+
+.imr-about-why-card:hover .imr-about-why-line {
+    width: 65px;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 991px) {
+    .imr-about-why {
+        padding: 60px 5%;
+    }
+
+    .imr-about-why-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    .imr-about-why-card {
+        padding: 28px 25px;
+    }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 576px) {
+    .imr-about-why {
+        padding: 50px 20px;
+    }
+
+    .imr-about-why-header {
+        margin-bottom: 30px;
+    }
+
+    .imr-about-why-header h2 {
+        font-size: 31px;
+    }
+
+    .imr-about-why-header p {
+        font-size: 12px;
+    }
+
+    .imr-about-why-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .imr-about-why-card {
+        padding: 24px 22px;
+    }
+
+    .imr-about-why-icon {
+        width: 48px;
+        height: 48px;
+
+        margin-bottom: 18px;
+
+        font-size: 21px;
+    }
+
+    .imr-about-why-card h3 {
+        font-size: 19px;
+    }
+
+    .imr-about-why-card p {
+        font-size: 12px;
+    }
+}

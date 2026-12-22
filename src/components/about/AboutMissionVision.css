@@ -1,0 +1,295 @@
+
+/* =================================
+   IMR SQUARE - MISSION & VISION
+================================= */
+
+.imr-mission-vision {
+    padding: 70px 6%;
+    background: #F8F5E9;
+}
+
+.imr-mv-container {
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+/* =================================
+   SECTION HEADER
+================================= */
+
+.imr-mv-header {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.imr-mv-eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    color: #A88A37;
+}
+
+.imr-mv-header h2 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 600;
+
+    color: #164C2D;
+}
+
+.imr-mv-header h2 span {
+    color: #C6A54A;
+    font-style: italic;
+}
+
+.imr-mv-header p {
+    margin-top: 15px;
+    margin-bottom: 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+
+    color: #71695D;
+}
+
+/* =================================
+   MISSION & VISION GRID
+================================= */
+
+.imr-mv-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 22px;
+
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+/* =================================
+   CARDS
+================================= */
+
+.imr-mv-card {
+    position: relative;
+
+    padding: 32px 30px;
+
+    background: #FFFDF6;
+
+    border: 1px solid rgba(198, 165, 74, 0.25);
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.imr-mv-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 15px 30px rgba(22, 76, 45, 0.09);
+}
+
+/* =================================
+   ICON
+================================= */
+
+.imr-mv-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 55px;
+    height: 55px;
+
+    margin-bottom: 20px;
+
+    border-radius: 50%;
+
+    background: #164C2D;
+
+    color: #D4AF57;
+    font-size: 24px;
+
+    box-shadow: 0 0 0 6px rgba(22, 76, 45, 0.07);
+
+    transition: all 0.3s ease;
+}
+
+.imr-mv-card:hover .imr-mv-icon {
+    background: #C6A54A;
+    color: #164C2D;
+    transform: scale(1.05);
+}
+
+/* =================================
+   CARD LABEL
+================================= */
+
+.imr-mv-label {
+    display: block;
+
+    margin-bottom: 12px;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+
+    color: #A88A37;
+}
+
+/* =================================
+   CARD HEADING
+================================= */
+
+.imr-mv-card h3 {
+    margin: 0 0 15px;
+
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 1.3;
+
+    color: #164C2D;
+}
+
+.imr-mv-card h3 span {
+    color: #C6A54A;
+    font-style: italic;
+}
+
+/* =================================
+   CARD DESCRIPTION
+================================= */
+
+.imr-mv-card p {
+    margin: 0;
+
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    line-height: 1.75;
+
+    color: #71695D;
+}
+
+/* =================================
+   GOLD ACCENT LINE
+================================= */
+
+.imr-mv-card-line {
+    width: 50px;
+    height: 3px;
+
+    margin-top: 22px;
+
+    border-radius: 5px;
+    background: #C6A54A;
+
+    transition: width 0.4s ease;
+}
+
+.imr-mv-card:hover .imr-mv-card-line {
+    width: 80px;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 991px) {
+    .imr-mission-vision {
+        padding: 60px 5%;
+    }
+
+    .imr-mv-grid {
+        gap: 18px;
+        max-width: 850px;
+    }
+
+    .imr-mv-card {
+        padding: 28px 25px;
+    }
+
+    .imr-mv-card h3 {
+        font-size: 26px;
+    }
+
+    .imr-mv-card p {
+        font-size: 12px;
+    }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 576px) {
+    .imr-mission-vision {
+        padding: 50px 20px;
+    }
+
+    .imr-mv-header {
+        margin-bottom: 30px;
+    }
+
+    .imr-mv-header h2 {
+        font-size: 31px;
+    }
+
+    .imr-mv-header p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .imr-mv-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .imr-mv-card {
+        padding: 25px 23px;
+    }
+
+    .imr-mv-icon {
+        width: 48px;
+        height: 48px;
+
+        margin-bottom: 18px;
+
+        font-size: 21px;
+
+        box-shadow: 0 0 0 5px rgba(22, 76, 45, 0.07);
+    }
+
+    .imr-mv-label {
+        font-size: 10px;
+        margin-bottom: 10px;
+    }
+
+    .imr-mv-card h3 {
+        font-size: 25px;
+        margin-bottom: 12px;
+    }
+
+    .imr-mv-card p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .imr-mv-card-line {
+        margin-top: 18px;
+    }
+}
