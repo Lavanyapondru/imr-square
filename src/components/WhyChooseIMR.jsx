@@ -145,7 +145,7 @@ function WhyChooseIMR() {
               <div className="imr-why-image-frame">
 
                 <img
-                  src="/public/images/why-choose-imr.png"
+                  src="/images/why-choose-imr.png"
                   alt="Luxury real estate development by IMR SQUARE Realty and Build"
                   className="imr-why-main-image"
                 />

@@ -9,7 +9,7 @@ const floorPlans = [
     title: "3 Bedroom Villa",
     subtitle: "Comfortable Family Living",
     area: "Add Area Details",
-    image: "/public/images/villa-3bhk-floorplan.png",
+    image: "/images/villa-3bhk-floorplan.png",
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ const floorPlans = [
     title: "4 Bedroom Villa",
     subtitle: "Spacious Luxury Living",
     area: "Add Area Details",
-    image: "/public/images/villa-4bhk-floorplan.png",
+    image: "/images/villa-4bhk-floorplan.png",
   },
 ];
 

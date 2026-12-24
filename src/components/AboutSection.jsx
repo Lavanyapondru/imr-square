@@ -32,7 +32,7 @@ function AboutSection() {
             <div className="imr-about-image-wrapper">
 
               <img
-                src="/public/images/about-villa.png"
+                src="/images/about-villa.png"
                 alt="Luxury residential property by IMR SQUARE Realty and Build"
                 className="imr-about-image"
               />

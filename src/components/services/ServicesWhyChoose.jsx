@@ -50,7 +50,7 @@ const ServicesWhyChoose = () => {
             <div className="imr-services-why-image">
 
               <img
-                src="/public/images/why-choose-imr.png"
+                src="/images/why-choose-imr.png"
                 alt="Premium residential property by IMR SQUARE"
               />
 

@@ -10,7 +10,7 @@ const projects = [
     category: "PREMIUM RESIDENTIAL",
     description:
       "Discover thoughtfully designed villas offering comfort, elegance, and a lifestyle of your choice.",
-    image: "/public/images/project-villa.jpg",
+    image: "/images/project-villa.jpg",
     icon: "bi-house-door",
     link: "/properties/villas",
   },
@@ -20,7 +20,7 @@ const projects = [
     category: "SMART INVESTMENTS",
     description:
       "Explore residential plots in promising locations and take the first step toward your dream home.",
-    image: "/public/images/project-plots.jpg",
+    image: "/images/project-plots.jpg",
     icon: "bi-grid-3x3-gap",
     link: "/properties/plots",
   },
@@ -30,7 +30,7 @@ const projects = [
     category: "MODERN LIVING",
     description:
       "Experience modern living spaces designed around convenience, quality, and everyday comfort.",
-    image: "/public/images/project-apartments.jpg",
+    image: "/images/project-apartments.jpg",
     icon: "bi-buildings",
     link: "/properties/apartments",
   },

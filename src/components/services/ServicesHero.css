@@ -15,7 +15,7 @@
       rgba(22, 76, 45, 0.72) 55%,
       rgba(22, 76, 45, 0.35) 100%
     ),
-    url("/public/images/services-hero.png");
+    url("/images/services-hero.png");
 
   background-size: cover;
   background-position: center;

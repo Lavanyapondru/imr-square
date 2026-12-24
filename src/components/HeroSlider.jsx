@@ -6,7 +6,7 @@ import "./HeroSlider.css";
 const slides = [
   {
     id: 1,
-    image: "/public/images/hero-villa.jpg",
+    image: "/images/hero-villa.jpg",
     subtitle: "PREMIUM REAL ESTATE SOLUTIONS",
     title: (
       <>
@@ -23,7 +23,7 @@ const slides = [
   },
   {
     id: 2,
-    image: "/public/images/hero-plots.jpg",
+    image: "/images/hero-plots.jpg",
     subtitle: "PRIME LOCATIONS • SMART INVESTMENTS",
     title: (
       <>
@@ -40,7 +40,7 @@ const slides = [
   },
   {
     id: 3,
-    image: "/public/images/hero-investment.jpg",
+    image: "/images/hero-investment.jpg",
     subtitle: "QUALITY • TRUST • VALUE",
     title: (
       <>

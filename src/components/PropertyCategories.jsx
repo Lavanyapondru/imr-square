@@ -9,7 +9,7 @@ const categories = [
     subtitle: "Premium Independent Living",
     description:
       "Experience elegant architecture, privacy, and thoughtfully designed homes for a premium lifestyle.",
-    image: "/public/images/category-villas.jpg",
+    image: "/images/category-villas.jpg",
     icon: "bi-house-door",
     link: "/properties?category=villas",
   },
@@ -19,7 +19,7 @@ const categories = [
     subtitle: "Build Your Dream Home",
     description:
       "Explore residential plots in promising locations and create a home that reflects your vision.",
-    image: "/public/images/category-plots.jpg",
+    image: "/images/category-plots.jpg",
     icon: "bi-layers",
     link: "/properties?category=plots",
   },
@@ -29,7 +29,7 @@ const categories = [
     subtitle: "Modern Urban Living",
     description:
       "Discover contemporary apartments designed for comfort, convenience, and everyday living.",
-    image: "/public/images/category-apartments.jpg",
+    image: "/images/category-apartments.jpg",
     icon: "bi-buildings",
     link: "/properties?category=apartments",
   },
@@ -39,7 +39,7 @@ const categories = [
     subtitle: "Spaces for Business Growth",
     description:
       "Find commercial spaces suited for offices, retail businesses, and long-term investment.",
-    image: "/public/images/category-commercial.jpg",
+    image: "/images/category-commercial.jpg",
     icon: "bi-shop",
     link: "/properties?category=commercial",
   },
