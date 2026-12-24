@@ -11,7 +11,7 @@
     align-items: center;
     overflow: hidden;
     margin-top: 0;
-    background-image: url("/public/images/about-hero.png");
+    background-image: url("/images/about-hero.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

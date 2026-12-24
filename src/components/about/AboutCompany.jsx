@@ -12,7 +12,7 @@ const AboutCompany = () => {
                 <div className="imr-about-company-image-wrapper">
                     <div className="imr-about-company-image">
                         <img
-                            src="/public/images/about-company-villa.png"
+                            src="/images/about-company-villa.png"
                             alt="Luxury villa by IMR SQUARE Realty and Build"
                         />
                     </div>
