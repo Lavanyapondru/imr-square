@@ -22,7 +22,7 @@ const projects = [
       "Explore residential plots in promising locations and take the first step toward your dream home.",
     image: "/images/project-plots.jpg",
     icon: "bi-grid-3x3-gap",
-    link: "/properties/plots",
+    link: "/properties/villas",
   },
   {
     id: 3,
@@ -32,7 +32,7 @@ const projects = [
       "Experience modern living spaces designed around convenience, quality, and everyday comfort.",
     image: "/images/project-apartments.jpg",
     icon: "bi-buildings",
-    link: "/properties/apartments",
+    link: "/properties/villas",
   },
 ];
 

@@ -11,7 +11,7 @@ const categories = [
       "Experience elegant architecture, privacy, and thoughtfully designed homes for a premium lifestyle.",
     image: "/images/category-villas.jpg",
     icon: "bi-house-door",
-    link: "/properties?category=villas",
+    link: "/properties/villas",
   },
   {
     id: 2,
@@ -21,7 +21,7 @@ const categories = [
       "Explore residential plots in promising locations and create a home that reflects your vision.",
     image: "/images/category-plots.jpg",
     icon: "bi-layers",
-    link: "/properties?category=plots",
+    link: "/properties/villas",
   },
   {
     id: 3,
@@ -31,7 +31,7 @@ const categories = [
       "Discover contemporary apartments designed for comfort, convenience, and everyday living.",
     image: "/images/category-apartments.jpg",
     icon: "bi-buildings",
-    link: "/properties?category=apartments",
+    link: "/properties/villas",
   },
   {
     id: 4,
@@ -41,7 +41,7 @@ const categories = [
       "Find commercial spaces suited for offices, retail businesses, and long-term investment.",
     image: "/images/category-commercial.jpg",
     icon: "bi-shop",
-    link: "/properties?category=commercial",
+    link: "/properties/villas",
   },
 ];
 
@@ -178,7 +178,7 @@ function PropertyCategories() {
         <div className="imr-categories-footer">
 
           <a
-            href="/properties"
+            href="/properties/villas"
             className="imr-categories-view-all"
           >
             View All Property Categories

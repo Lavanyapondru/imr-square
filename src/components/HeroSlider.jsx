@@ -90,7 +90,7 @@ const HeroSlider = () => {
 
   const buttonPath = [
     "/projects",
-    "/properties/residential-plots",
+    "/properties/villas",
     "/contact",
   ];
 

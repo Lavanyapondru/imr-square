@@ -13,7 +13,7 @@ const PlotsHero = () => {
         <div className="plots-hero-breadcrumb">
           <Link to="/">Home</Link>
           <i className="bi bi-chevron-right"></i>
-          <Link to="/properties">Properties</Link>
+          <Link to="/properties/villas">Properties</Link>
           <i className="bi bi-chevron-right"></i>
           <span>Residential Plots</span>
         </div>

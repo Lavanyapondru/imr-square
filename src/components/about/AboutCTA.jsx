@@ -28,7 +28,7 @@ const AboutCTA = () => {
                 <div className="imr-about-cta-buttons">
 
                     <Link
-                        to="/properties"
+                        to="/properties/villas"
                         className="imr-about-cta-primary"
                     >
                         Explore Properties

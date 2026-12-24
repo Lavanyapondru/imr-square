@@ -96,7 +96,7 @@ function Footer() {
               </li>
 
               <li>
-                <a href="/properties">Properties</a>
+                <a href="/properties/villas">Properties</a>
               </li>
 
               <li>

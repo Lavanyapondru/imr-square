@@ -13,6 +13,7 @@ const properties = [
     size: "3 BHK / 4 BHK",
     area: "Custom Built",
     price: "₹ Price on Request",
+     path: "/properties/villas",
     description:
       "Discover thoughtfully designed villas with modern architecture, elegant interiors, and comfortable living spaces.",
   },
@@ -26,6 +27,7 @@ const properties = [
     size: "150 - 300 Sq. Yards",
     area: "Residential Layout",
     price: "₹ Price on Request",
+     path: "/properties/villas",
     description:
       "Explore residential plots in promising locations with planned infrastructure and convenient access.",
   },
@@ -39,6 +41,7 @@ const properties = [
     size: "2 BHK / 3 BHK",
     area: "Contemporary Homes",
     price: "₹ Price on Request",
+     path: "/properties/villas",
     description:
       "Find comfortable modern apartments designed to support everyday convenience and a quality lifestyle.",
   },
@@ -211,7 +214,7 @@ function FeaturedProperties() {
                   <div className="imr-property-actions">
 
                     <a
-                      href={`/properties/${property.id}`}
+                       href={`${property.path}`}
                       className="imr-property-details-btn"
                     >
                       View Details
@@ -246,7 +249,7 @@ function FeaturedProperties() {
         <div className="imr-featured-footer">
 
           <a
-            href="/properties"
+            href="/properties/villas"
             className="imr-featured-view-all"
           >
             Explore All Properties
